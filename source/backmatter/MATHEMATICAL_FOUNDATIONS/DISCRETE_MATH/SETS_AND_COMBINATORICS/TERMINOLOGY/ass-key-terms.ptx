@@ -1,0 +1,97 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<assemblage xml:id="ass-sets-and-combinatorics-definitions" xmlns:xi="http://www.w3.org/2001/XInclude">
+<title>Key Terms</title>
+  <p>
+    <!-- Clean, Unnumbered 'Local Glossary' for Minor Terms -->
+    <dl>
+        <li xml:id="term-set">
+          <title><term>Set</term></title>
+
+          <notation>
+            <usage><m>\{ \dots \}</m></usage>
+            <description>Roster notation for a set</description>
+          </notation>
+
+          <p>
+            A collection of distinct objects. The order in which its elements are written does not matter, and listing an
+            element more than once does not add another element to the set.
+          </p>
+        </li>
+
+        <li xml:id="term-element">
+          <title><term>Element</term></title>
+
+          <p>An object contained in a set.</p>
+        </li>
+
+        <li xml:id="term-member">
+          <title><term>Member</term></title>
+
+          <p>Another name for an element of a set.</p>
+        </li>
+
+        <li xml:id="term-cardinality">
+          <title><term>Cardinality</term></title>
+
+          <p>
+            For a finite set <m>A</m>, the number of elements it contains, written <m>|A|</m>.
+          </p>
+        </li>
+
+        <li xml:id="term-size">
+          <title><term>Size</term></title>
+
+          <p>Another name for the cardinality of a set.</p>
+        </li>
+
+        <li xml:id="notation-universal-set">
+          <title><term>Universal Set</term></title>
+
+          <notation>
+            <usage><m>\mathcal{U}</m></usage>
+            <description>Universal set of all possible admissible states</description>
+          </notation>
+
+          <p>
+            A context-specific domain <m>\mathcal{U}</m> containing all admissible elements that comprise a framework of
+            interest.
+          </p>
+        </li>
+
+        <li xml:id="notation-index-set">
+          <title><term>Index Set</term></title>
+
+          <notation>
+            <usage><m>\mathcal{I}_n</m></usage>
+            <description>Index set of elements</description>
+          </notation>
+
+          <p>
+            A set <m>\mathcal{I}_n \cong \{1, 2, \dots, n\}, n\in\mathbb{Z}^+</m> that acts as a dedicated counting space used to label
+            and track elements of others sets.
+          </p>
+          <p>
+            In computer science convention, index sets are usually defined as <m>\mathcal{I}_n \cong \{0, 1, 2, \dots, n\}, n\in\mathbb{N}_0</m>.
+          </p>
+        </li>
+
+        <li xml:id="convention-sequence">
+          <title><term>Sequence</term></title>
+
+          <notation>
+            <usage><m>(a_k)_{k \in \mathcal{I}_n}</m></usage>
+            <description>Sequence indexed by set <m>\mathcal{I}_n</m></description>
+          </notation>
+
+          <p>
+          <m>(a_k)_{k \in \mathcal{I}_n}</m>
+          </p>
+
+          <p>
+            An ordered, repeatable list of terms that are mapped directly from an index space.
+          </p>
+        </li>
+      </dl>
+    </p>
+</assemblage>

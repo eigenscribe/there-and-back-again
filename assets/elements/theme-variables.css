@@ -205,6 +205,14 @@ html.dark-mode {
           #FF5500 100%
   ) !important;
 
+  --gradient-remark: linear-gradient(
+          130deg,
+          #ff76a1 0%,
+          #ff40a1 38.2%,
+          #c850c0 61.8%,
+          #7952f5 100%
+  ) !important;
+
   --gradient-purple-to-pink-1: linear-gradient(
   135deg,
             rgba(99, 102, 241) 0%,

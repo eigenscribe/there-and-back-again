@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<convention xml:id="convention-heuristic-discrete-bounds" xmlns:xi="http://www.w3.org/2001/XInclude">
+  <title>:ember: Choosing Discrete Bounds on <m>\mathbb{Z}</m></title>
+
+  <p>
+    When working over discrete domains (e.g., <m>\mathbb{Z}</m>), consecutive have no elements in
+    between them. We can formulate this as
+  </p>
+  <assemblage>
+    <title>Heuristic</title>
+    <p>
+      Use the following heuristic when choosing notation:
+      <il>
+        <li><alert>Strict bounds notation:</alert></li>
+        <li><alert>Inclusive bounds notation:</alert></li>
+      </il>
+    </p>
+  </assemblage>
+
+  <example>
+    <title>Set <m>i=1 \implies j=2</m></title>
+
+    <p>
+      If we set <m>i=1</m> this gives us <m>j=2</m> and <md>\mathbb{Z}_{>1}=\mathbb{Z}_{\geq 2} \, .</md>
+    </p>
+  </example>
+</convention>

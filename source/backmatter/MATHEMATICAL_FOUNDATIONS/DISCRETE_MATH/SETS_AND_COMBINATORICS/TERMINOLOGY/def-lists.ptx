@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<definition xml:id="def-list" xmlns:xi="http://www.w3.org/2001/XInclude">
+    <title><term>Lists</term></title>
+    <idx><term>list</term></idx>
+    <idx><term>length</term></idx>
+
+    <notation>
+      <usage><m>( \dots )</m></usage>
+      <description>A list <m>L: \mathcal{I}_n \to \mathcal{U}</m></description>
+    </notation>
+
+    <statement>
+      <p>
+        A collection of elements from a universal set <m>\mathcal{U}</m> defined by a function:
+      </p>
+      <md>
+        L: \mathcal{I}_n \to \mathcal{U}
+      </md>
+      <p>
+        where <m>\mathcal{I}_n</m> is a finite index set.
+      </p>
+      <p>
+        The number of elements in a list is called its <term>length</term>.
+      </p>
+    </statement>
+
+    <insight>
+      <statement>
+        Unlike sets, a list is order-dependent and may consist of repeated elements.
+      </statement>
+    </insight>
+</definition>

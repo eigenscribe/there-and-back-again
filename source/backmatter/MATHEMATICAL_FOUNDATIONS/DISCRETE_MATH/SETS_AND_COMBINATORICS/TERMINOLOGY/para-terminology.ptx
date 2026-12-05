@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<paragraphs xml:id="para-sets-and-combinatorics-terminology" xmlns:xi="http://www.w3.org/2001/XInclude">
+  <title>Sets and Combinatorics Key Terms and Definitions</title>
+
+  <xi:include href="ass-key-terms.ptx"/>
+  <xi:include href="def-lists.ptx"/>
+</paragraphs>

@@ -3,7 +3,8 @@
 <subsection xml:id="subsec-sets-and-combinatorics" xmlns:xi="http://www.w3.org/2001/XInclude">
   <title>Sets and Combinatorics</title>
 
-  <xi:include href="para-terminology.ptx"/>
+  <xi:include href="TERMINOLOGY/para-terminology.ptx" />
+  <xi:include href="CONVENTIONS/para-conventions.ptx" />
 
 
 </subsection>

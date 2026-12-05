@@ -575,10 +575,11 @@
 /*  8.14 — Purple Definitions / Hints                           */
 /* ============================================================ */
 
-.ptx-content .hint .heading,
-.ptx-content .hint summary.knowl__link,
-.ptx-content .definition-like .heading,
-.ptx-content .definition .heading {
+.ptx-content .hint > .heading,
+.ptx-content .hint > summary.knowl__link > .heading,
+.ptx-content .hint > summary.knowl__link,
+.ptx-content .definition-like > .heading,
+.ptx-content .definition > .heading {
   background-image: linear-gradient(
     130deg,
     #a855f7 0%,
@@ -602,13 +603,13 @@
 
 
 /* Definitions */
-.ptx-content .definition-like .heading,
-.ptx-content .definition .heading {
+.ptx-content .definition-like > .heading,
+.ptx-content .definition > .heading {
   font-size: 1.15rem !important;
 }
 
-.ptx-content .definition-like .heading::after,
-.ptx-content .definition .heading::after {
+.ptx-content .definition-like > .heading::after,
+.ptx-content .definition > .heading::after {
   content: "" !important;
   display: block !important;
   width: 100%;
@@ -643,27 +644,28 @@
 
 
 /* Hints */
-.ptx-content .hint .heading,
-.ptx-content .hint summary.knowl__link {
+.ptx-content .hint > .heading,
+.ptx-content .hint > summary.knowl__link > .heading,
+.ptx-content .hint > summary.knowl__link {
   font-size: 1rem !important;
 }
 
-.ptx-content .hint summary.knowl__link {
+.ptx-content .hint > summary.knowl__link {
   display: list-item !important;
   list-style: disclosure-closed !important;
   width: fit-content !important;
 }
 
-.ptx-content .hint summary.knowl__link[open] {
+.ptx-content .hint > summary.knowl__link[open] {
   list-style: disclosure-open !important;
 }
 
-.ptx-content .hint summary.knowl__link * {
+.ptx-content .hint > summary.knowl__link * {
   -webkit-text-fill-color: inherit !important;
   color: inherit !important;
 }
 
-.ptx-content .hint summary.knowl__link::marker {
+.ptx-content .hint > summary.knowl__link::marker {
   color: #8b5cf6 !important;
 }
 
@@ -690,16 +692,8 @@
 /*   identity, lemma, proposition, proof)                       */
 /* ============================================================ */
 
-.ptx-content .theorem-like .heading,
-.ptx-content .theorem .heading,
-.ptx-content .algorithm .heading,
-.ptx-content .claim .heading,
-.ptx-content .corollary .heading,
-.ptx-content .fact .heading,
-.ptx-content .identity .heading,
-.ptx-content .lemma .heading,
-.ptx-content .proposition .heading,
-.ptx-content .proof .heading {
+.ptx-content :is(.theorem-like, .theorem, .algorithm, .claim, .corollary, .fact, .identity, .lemma, .proposition, .proof) > .heading,
+.ptx-content :is(.theorem-like, .theorem, .algorithm, .claim, .corollary, .fact, .identity, .lemma, .proposition, .proof) > summary.knowl__link > .heading {
   background-image: linear-gradient(
     130deg,
     #039600 0%,
@@ -720,15 +714,8 @@
   animation: gradient-shift 5s ease infinite !important;
 }
 
-.ptx-content .theorem-like .heading::after,
-.ptx-content .theorem .heading::after,
-.ptx-content .algorithm .heading::after,
-.ptx-content .claim .heading::after,
-.ptx-content .corollary .heading::after,
-.ptx-content .fact .heading::after,
-.ptx-content .identity .heading::after,
-.ptx-content .lemma .heading::after,
-.ptx-content .proposition .heading::after {
+.ptx-content :is(.theorem-like, .theorem, .algorithm, .claim, .corollary, .fact, .identity, .lemma, .proposition) > .heading::after,
+.ptx-content :is(.theorem-like, .theorem, .algorithm, .claim, .corollary, .fact, .identity, .lemma, .proposition) > summary.knowl__link > .heading::after {
   content: "" !important;
   display: block !important;
   width: 100%;
@@ -771,8 +758,9 @@
 /*  8.16 — Pink Solutions                                      */
 /* ============================================================ */
 
-.ptx-content .solution .heading,
-.ptx-content .solution summary.knowl__link {
+.ptx-content .solution > .heading,
+.ptx-content .solution > summary.knowl__link > .heading,
+.ptx-content .solution > summary.knowl__link {
   background-image: var(--gradient-pink) !important;
   font-family: 'Aclonica', sans-serif !important;
   font-size: 1rem !important;
@@ -780,8 +768,9 @@
   text-decoration: none !important;
 }
 
-.ptx-content .solution .heading::after,
-.ptx-content .solution summary.knowl__link::after {
+.ptx-content .solution > .heading::after,
+.ptx-content .solution > summary.knowl__link > .heading::after,
+.ptx-content .solution > summary.knowl__link::after {
   content: "" !important;
   display: block !important;
   width: 100%;
@@ -790,7 +779,7 @@
   background: var(--gradient-pink) !important;
 }
 
-.ptx-content .solution summary.knowl__link {
+.ptx-content .solution > summary.knowl__link {
   -webkit-background-clip: text !important;
   background-clip: text !important;
   -webkit-text-fill-color: transparent !important;
@@ -801,16 +790,16 @@
   width: fit-content !important;
 }
 
-.ptx-content .solution summary.knowl__link[open] {
+.ptx-content .solution > summary.knowl__link[open] {
   list-style: disclosure-open !important;
 }
 
-.ptx-content .solution summary.knowl__link * {
+.ptx-content .solution > summary.knowl__link * {
   -webkit-text-fill-color: inherit !important;
   color: inherit !important;
 }
 
-.ptx-content .solution summary.knowl__link::marker {
+.ptx-content .solution > summary.knowl__link::marker {
   color: #ff40a1 !important;
 }
 
@@ -834,8 +823,9 @@
 /*  8.17 — Sky Blue Answers                                    */
 /* ============================================================ */
 
-.ptx-content .answer .heading,
-.ptx-content .answer summary.knowl__link {
+.ptx-content .answer > .heading,
+.ptx-content .answer > summary.knowl__link > .heading,
+.ptx-content .answer > summary.knowl__link {
   background-image: linear-gradient(
     130deg,
     #14b5ff 0%,
@@ -850,8 +840,9 @@
   text-decoration: none !important;
 }
 
-.ptx-content .answer .heading::after,
-.ptx-content .answer summary.knowl__link::after {
+.ptx-content .answer > .heading::after,
+.ptx-content .answer > summary.knowl__link > .heading::after,
+.ptx-content .answer > summary.knowl__link::after {
   content: "" !important;
   display: block !important;
   width: 100%;
@@ -867,7 +858,7 @@
   ) !important;
 }
 
-.ptx-content .answer summary.knowl__link {
+.ptx-content .answer > summary.knowl__link {
   -webkit-background-clip: text !important;
   background-clip: text !important;
   -webkit-text-fill-color: transparent !important;
@@ -878,16 +869,16 @@
   width: fit-content !important;
 }
 
-.ptx-content .answer summary.knowl__link[open] {
+.ptx-content .answer > summary.knowl__link[open] {
   list-style: disclosure-open !important;
 }
 
-.ptx-content .answer summary.knowl__link * {
+.ptx-content .answer > summary.knowl__link * {
   -webkit-text-fill-color: inherit !important;
   color: inherit !important;
 }
 
-.ptx-content .answer summary.knowl__link::marker {
+.ptx-content .answer > summary.knowl__link::marker {
   color: #14b5ff !important;
 }
 
@@ -912,15 +903,8 @@
 /*  (Example-Like: example, problem, question)                  */
 /* ============================================================ */
 
-.ptx-content .example-like .heading,
-.ptx-content .example .heading,
-.ptx-content .problem .heading,
-.ptx-content .question .heading,
-.ptx-content .exercise-like .heading,
-.ptx-content .exercise .heading,
-.ptx-content section.introduction .heading,
-.ptx-content .biblio .heading,
-.ptx-content .abstract .heading {
+.ptx-content :is(.example-like, .example, .problem, .question, .exercise-like, .exercise, section.introduction, .biblio, .abstract) > .heading,
+.ptx-content :is(.example-like, .example, .problem, .question, .exercise-like, .exercise) > summary.knowl__link > .heading {
   background-image: linear-gradient(
     130deg,
     #14B5FF 0%,
@@ -941,12 +925,8 @@
   animation: gradient-shift 5s ease infinite !important;
 }
 
-.ptx-content .example-like .heading::after,
-.ptx-content .example .heading::after,
-.ptx-content .problem .heading::after,
-.ptx-content .question .heading::after,
-.ptx-content .exercise-like .heading::after,
-.ptx-content .exercise .heading::after {
+.ptx-content :is(.example-like, .example, .problem, .question, .exercise-like, .exercise) > .heading::after,
+.ptx-content :is(.example-like, .example, .problem, .question, .exercise-like, .exercise) > summary.knowl__link > .heading::after {
   content: "" !important;
   display: block !important;
   width: 100%;
@@ -985,18 +965,14 @@
 
 
 /* ============================================================ */
-/*  8.19 — Orange Remarks / Insights / Warnings / Conventions   */
+/*  8.19 — Pink-Purple Remarks / Insights / Warnings / Conventions */
 /*  (Remark-Like: remark, convention, insight, note,            */
 /*   observation, warning)                                      */
 /* ============================================================ */
 
-.ptx-content .remark-like .heading,
-.ptx-content .remark .heading,
-.ptx-content .convention .heading,
-.ptx-content .insight .heading,
-.ptx-content .observation .heading,
-.ptx-content .warning .heading {
-  background-image: var(--gradient-orange) !important;
+.ptx-content :is(.remark-like, .remark, .convention, .insight, .observation, .warning) > .heading,
+.ptx-content :is(.remark-like, .remark, .convention, .insight, .observation, .warning) > summary.knowl__link > .heading {
+  background-image: var(--gradient-remark) !important;
 
   font-family: 'Aclonica', sans-serif !important;
   letter-spacing: 0.02em;
@@ -1011,18 +987,14 @@
   animation: gradient-shift 5s ease infinite !important;
 }
 
-.ptx-content .remark-like .heading::after,
-.ptx-content .remark .heading::after,
-.ptx-content .convention .heading::after,
-.ptx-content .insight .heading::after,
-.ptx-content .observation .heading::after,
-.ptx-content .warning .heading::after {
+.ptx-content :is(.remark-like, .remark, .convention, .insight, .observation, .warning) > .heading::after,
+.ptx-content :is(.remark-like, .remark, .convention, .insight, .observation, .warning) > summary.knowl__link > .heading::after {
   content: "" !important;
   display: block !important;
   width: 100%;
   height: 2px;
   margin-top: 2px;
-  background: var(--gradient-orange) !important;
+  background: var(--gradient-remark) !important;
 }
 
 .ptx-content .remark-like::before,
@@ -1037,7 +1009,7 @@
   left: 0;
   bottom: 0;
 
-  background: var(--gradient-orange) !important;
+  background: var(--gradient-remark) !important;
 }
 
 
@@ -1047,13 +1019,8 @@
 /*   hypothesis, principle)                                     */
 /* ============================================================ */
 
-.ptx-content .axiom-like .heading,
-.ptx-content .axiom .heading,
-.ptx-content .assumption .heading,
-.ptx-content .conjecture .heading,
-.ptx-content .heuristic .heading,
-.ptx-content .hypothesis .heading,
-.ptx-content .principle .heading {
+.ptx-content :is(.axiom-like, .axiom, .assumption, .conjecture, .heuristic, .hypothesis, .principle) > .heading,
+.ptx-content :is(.axiom-like, .axiom, .assumption, .conjecture, .heuristic, .hypothesis, .principle) > summary.knowl__link > .heading {
   background-image: linear-gradient(
     130deg,
     #FBBF24 0%,
@@ -1075,13 +1042,8 @@
   animation: gradient-shift 5s ease infinite !important;
 }
 
-.ptx-content .axiom-like .heading::after,
-.ptx-content .axiom .heading::after,
-.ptx-content .assumption .heading::after,
-.ptx-content .conjecture .heading::after,
-.ptx-content .heuristic .heading::after,
-.ptx-content .hypothesis .heading::after,
-.ptx-content .principle .heading::after {
+.ptx-content :is(.axiom-like, .axiom, .assumption, .conjecture, .heuristic, .hypothesis, .principle) > .heading::after,
+.ptx-content :is(.axiom-like, .axiom, .assumption, .conjecture, .heuristic, .hypothesis, .principle) > summary.knowl__link > .heading::after {
   content: "" !important;
   display: block !important;
   width: 100%;
@@ -1125,12 +1087,8 @@
 /*   project, task)                                             */
 /* ============================================================ */
 
-.ptx-content .project-like .heading,
-.ptx-content .project .heading,
-.ptx-content .activity .heading,
-.ptx-content .exploration .heading,
-.ptx-content .investigation .heading,
-.ptx-content .task .heading {
+.ptx-content :is(.project-like, .project, .activity, .exploration, .investigation, .task) > .heading,
+.ptx-content :is(.project-like, .project, .activity, .exploration, .investigation, .task) > summary.knowl__link > .heading {
   background-image: linear-gradient(
     130deg,
     #22D3EE 0%,
@@ -1152,12 +1110,8 @@
   animation: gradient-shift 5s ease infinite !important;
 }
 
-.ptx-content .project-like .heading::after,
-.ptx-content .project .heading::after,
-.ptx-content .activity .heading::after,
-.ptx-content .exploration .heading::after,
-.ptx-content .investigation .heading::after,
-.ptx-content .task .heading::after {
+.ptx-content :is(.project-like, .project, .activity, .exploration, .investigation, .task) > .heading::after,
+.ptx-content :is(.project-like, .project, .activity, .exploration, .investigation, .task) > summary.knowl__link > .heading::after {
   content: "" !important;
   display: block !important;
   width: 100%;
@@ -1198,13 +1152,13 @@
 /*  8.22 — Assemblage Headings / Accent                         */
 /* ============================================================ */
 
-.ptx-content .assemblage-like .heading::after,
-.ptx-content .assemblage-like .heading::before {
+.ptx-content .assemblage-like > .heading::after,
+.ptx-content .assemblage-like > .heading::before {
   content: none !important;
   display: none !important;
 }
 
-.ptx-content .assemblage-like .heading {
+.ptx-content .assemblage-like > .heading {
   background-image: linear-gradient(
     130deg,
     #14B5FF 0%,

@@ -503,7 +503,7 @@
       "tags": [
         "primes"
       ],
-      "description": "In :logo: There and Back Again, we use the define the set of primes \\mathcal{P} as the set of integers greater than 1...",
+      "description": "In :logo: There and Back Again, we define the set of primes \\mathcal{P} as the set of integers greater than 1 that ar...",
       "group": "backmatter",
       "color": "#9013fe",
       "tag_type": "definition"
@@ -519,24 +519,19 @@
       "tag_type": "subsection"
     },
     {
-      "id": "def-set",
-      "title": "Set",
-      "url": "para-sets-and-combinatorics-terminology.html#def-set",
-      "tags": [
-        "cardinality",
-        "element",
-        "set",
-        "size"
-      ],
-      "description": "An order-independent collection of distinct items called elements (or members).",
+      "id": "subsec-sets-and-combinatorics",
+      "title": "Sets and Combinatorics",
+      "url": "subsec-sets-and-combinatorics.html",
+      "tags": [],
+      "description": "",
       "group": "backmatter",
       "color": "#9013fe",
-      "tag_type": "definition"
+      "tag_type": "subsection"
     },
     {
       "id": "def-list",
-      "title": "List",
-      "url": "para-sets-and-combinatorics-terminology.html#def-list",
+      "title": "Lists",
+      "url": "def-list.html",
       "tags": [
         "length",
         "list"
@@ -547,14 +542,14 @@
       "tag_type": "definition"
     },
     {
-      "id": "subsec-sets-and-combinatorics",
-      "title": "Sets and Combinatorics",
-      "url": "subsec-sets-and-combinatorics.html",
+      "id": "convention-heuristic-discrete-bounds",
+      "title": ":ember: Choosing Discrete Bounds on \\mathbb{Z}",
+      "url": "convention-heuristic-discrete-bounds.html",
       "tags": [],
-      "description": "",
+      "description": "When working over discrete domains (e.g., \\mathbb{Z}), consecutive have no elements in between them. We can formulate...",
       "group": "backmatter",
       "color": "#9013fe",
-      "tag_type": "subsection"
+      "tag_type": "convention"
     },
     {
       "id": "sec-trigonometry",
