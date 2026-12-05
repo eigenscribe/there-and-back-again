@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<definition xml:id="def-primes-and-composite-numbers" xmlns:xi="http://www.w3.org/2001/XInclude">
+  <title>Primes and Composite Numbers</title>
+
+  <statement>
+    <p>
+      For any positive integer <m>n\in\mathbb{Z}^+</m>, let
+    </p>
+    <md>
+      D(n) = \{ d \in \mathbb{Z}^+ \mid d \mid n
+    </md>
+    <p>
+      denote its set of positive divisors.
+    </p>
+  </statement>
+  <convention>
+    <idx><term>prime</term></idx>
+    <idx><term>composite</term></idx>
+    <p>
+      :logo: Classify the integers <m>\mathbb{Z}_{\geq 2}</m> into two disjoint sets:
+      <ol>
+        <li>
+          <p>
+            A number <m>p\in\mathbb{Z}_{\geq 2}</m> is <term>prime</term> if <md>\vert D(p) \vert = 2</md>.
+            Here, its only positive divisors are <m>1</m> and <m>p</m>. Se <xref ref="def-primes" text="custom">primes
+            definition</xref> for more details.
+          </p>
+        </li>
+          <p>
+            A number <m>n\in\mathbb{Z}_{\geq 2}</m> is <term>composite</term> if <md>\vert D(n) > 2</md>.
+          </p>
+        <li>
+
+        </li>
+      </ol>
+    </p>
+  </convention>
+
+ </definition>

@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<definition xml:id="def-composite-numbers" xmlns:xi="http://ww.w3.org/2001/XInclude">
+    <title>Set of Composite Numbers</title>
+    <idx><term>composite numbers</term></idx>
+
+    <notation>
+      <usage><m>\mathcal{C}</m></usage>
+      <description><p>the set of all composite numbers</p></description>
+    </notation>
+
+    <statement>
+      <p>
+        The set of <term>composite numbers</term> is given by
+      </p>
+      <md>
+        \mathcal{C} = \mathbb{Z}_{\geq 2} \setminus \mathcal{P} = \{a \cdot b \mid a,b \in \mathbb{Z}_{\geq 2}
+      </md>
+    </statement>
+</definition>

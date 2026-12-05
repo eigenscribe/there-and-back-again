@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<insight xml:id="insight-multiplicative-classification" xmlns:xi="http://ww.w3.org/2001/XInclude">
+    <title>Multiplicative Classification of <m>Z^+</m></title>
+
+    <p>
+      Every positive integer falls into exactly one of three disjoint classes:
+      <ol>
+        <li><em>the unit</em> <m>\{1\}</m></li>
+        <li><xref ref="def-primes" text="custom">the primes</xref> <m>\mathcal{P}</m></li>
+        <li><xref ref="def-composite-numbers" text="custom">the composite numbers</xref> <m>\mathcal{C}</m></li>
+      </ol>
+    </p>
+    <p>This yields the partition</p>
+    <md>
+      \mathbb{Z}^+ = \{1\} \sqcup \mathcal{P} \sqcup \mathcal{C}
+    </md>
+</insight>

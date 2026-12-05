@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<subsubsection xml:id="subsub-primes-and-composite-numbers" xmlns:xi="http://www.w3.org/2001/XInclude">
+  <title>Prime and Composite Numbers</title>
+
+  <!-- need to include a definition for composite nubmers somwhere -->
+
+  <xi:include href="def-composite-numbers.ptx" />
+  <xi:include href="def-primes.ptx" />
+  <xi:include href="insight-multiplicative-classification.ptx" />
+  <xi:include href="def-prime-and-composite-numbers.ptx" />
+  <xi:include href="para-prime-powers.ptx" />
+
+</subsubsection>

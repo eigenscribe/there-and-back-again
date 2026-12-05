@@ -1,6 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
 
-
 <paragraphs xml:id="para-prime-powers" xmlns:xi="http://ww.w3.org/2001/XInclude">
 
   <definition xml:id="def-prime-powers">
@@ -15,15 +14,14 @@
         \{p^k : p \in \mathcal{P}, \, k\in \mathbb{Z}^+\}
       </md>
     </statement>
-    <note>
-      <title>Note on <m>k=0</m></title>
+    <warning>
+      <title>:ember: <m>k=0</m></title>
       <p>
-        Restricting <m>k</m> to <xref ref="li-natural-numbers" text="custom">positive integers</xref>
-        <m>\mathbb{Z}^+</m> (i.e., <m>k\geq 1</m>) excludes <m>p^0=1</m> from the set. Here,
-        <xref ref="li-natural-numbers" text="custom">the natural numbers</xref> <m>\mathbb{N}</m> are the same set,
-        but other sources may include zero in <m>\mathbb{N}</m>.
+        Restricting <m>k</m> to positive integers <m>\mathbb{Z}^+</m> (i.e., <m>k\geq 1</m>) explicitly excludes
+        <m>p^0=1</m> from the set.Always make sure to reconcile any cross references that define the prime powers using
+        <m>k\in\mathbb{N}</m>.
       </p>
-    </note>
+    </warning>
   </definition>
 
 </paragraphs>

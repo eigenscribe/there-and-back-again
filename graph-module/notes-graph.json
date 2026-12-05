@@ -485,40 +485,6 @@
       "tag_type": "section"
     },
     {
-      "id": "def-prime-powers",
-      "title": "Prime Powers",
-      "url": "para-prime-powers.html#def-prime-powers",
-      "tags": [
-        "prime powers"
-      ],
-      "description": "Unless otherwise specified, we will use the standard set-theoretic definition of prime powers:",
-      "group": "backmatter",
-      "color": "#9013fe",
-      "tag_type": "definition"
-    },
-    {
-      "id": "def-set-of-primes",
-      "title": "Set of Primes",
-      "url": "para-primes.html#def-set-of-primes",
-      "tags": [
-        "primes"
-      ],
-      "description": "In :logo: There and Back Again, we define the set of primes \\mathcal{P} as the set of integers greater than 1 that ar...",
-      "group": "backmatter",
-      "color": "#9013fe",
-      "tag_type": "definition"
-    },
-    {
-      "id": "subsec-primes",
-      "title": "Prime Numbers",
-      "url": "subsec-primes.html",
-      "tags": [],
-      "description": "",
-      "group": "backmatter",
-      "color": "#9013fe",
-      "tag_type": "subsection"
-    },
-    {
       "id": "subsec-sets-and-combinatorics",
       "title": "Sets and Combinatorics",
       "url": "subsec-sets-and-combinatorics.html",
@@ -550,6 +516,75 @@
       "group": "backmatter",
       "color": "#9013fe",
       "tag_type": "convention"
+    },
+    {
+      "id": "subsec-elementary-number-theory",
+      "title": "Elementary Number Theory",
+      "url": "subsec-elementary-number-theory.html",
+      "tags": [],
+      "description": "Elementary number theory investigates the properties of the integers \\mathbb{Z}. In particular, much focus is given t...",
+      "group": "backmatter",
+      "color": "#9013fe",
+      "tag_type": "subsection"
+    },
+    {
+      "id": "def-prime-powers",
+      "title": "Prime Powers",
+      "url": "para-prime-powers.html#def-prime-powers",
+      "tags": [
+        "prime powers"
+      ],
+      "description": "Unless otherwise specified, we will use the standard set-theoretic definition of prime powers:",
+      "group": "backmatter",
+      "color": "#9013fe",
+      "tag_type": "definition"
+    },
+    {
+      "id": "def-composite-numbers",
+      "title": "Set of Composite Numbers",
+      "url": "def-composite-numbers.html",
+      "tags": [
+        "composite numbers"
+      ],
+      "description": "the set of all composite numbers",
+      "group": "backmatter",
+      "color": "#9013fe",
+      "tag_type": "definition"
+    },
+    {
+      "id": "insight-multiplicative-classification",
+      "title": "Multiplicative Classification of Z^+",
+      "url": "insight-multiplicative-classification.html",
+      "tags": [],
+      "description": "Every positive integer falls into exactly one of three disjoint classes: the unit \\{1\\} the primes \\mathcal{P} the co...",
+      "group": "backmatter",
+      "color": "#9013fe",
+      "tag_type": "insight"
+    },
+    {
+      "id": "def-primes",
+      "title": "Set of Primes",
+      "url": "def-primes.html",
+      "tags": [
+        "primes"
+      ],
+      "description": "In :logo: There and Back Again, we define the set of primes \\mathcal{P} as the set of integers greater than 1 that ar...",
+      "group": "backmatter",
+      "color": "#9013fe",
+      "tag_type": "definition"
+    },
+    {
+      "id": "def-primes-and-composite-numbers",
+      "title": "Primes and Composite Numbers",
+      "url": "def-primes-and-composite-numbers.html",
+      "tags": [
+        "composite",
+        "prime"
+      ],
+      "description": "For any positive integer n\\in\\mathbb{Z}^+, let",
+      "group": "backmatter",
+      "color": "#9013fe",
+      "tag_type": "definition"
     },
     {
       "id": "sec-trigonometry",
@@ -2434,6 +2469,24 @@
     {
       "source": "def-dirac-delta",
       "target": "note-dirac-delta-interpretation",
+      "type": "reference",
+      "weight": 2
+    },
+    {
+      "source": "insight-multiplicative-classification",
+      "target": "def-primes",
+      "type": "reference",
+      "weight": 2
+    },
+    {
+      "source": "insight-multiplicative-classification",
+      "target": "def-composite-numbers",
+      "type": "reference",
+      "weight": 2
+    },
+    {
+      "source": "def-primes-and-composite-numbers",
+      "target": "def-primes",
       "type": "reference",
       "weight": 2
     },

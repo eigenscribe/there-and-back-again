@@ -1,8 +1,6 @@
 <?xml version="1.0" encoding="UTF-8"?>
 
-<paragraphs xml:id="para-primes" xmlns:xi="http://ww.w3.org/2001/XInclude">
-
-  <definition xml:id="def-set-of-primes">
+<definition xml:id="def-primes" xmlns:xi="http://www.w3.org/2001/XInclude">
     <title>Set of Primes</title>
     <idx>primes</idx>
 
@@ -24,6 +22,4 @@
         <xref ref="li-natural-numbers" text="custom">positive integers</xref> greater than <m>1</m>.
       </p>
     </statement>
-  </definition>
-
-</paragraphs>
+</definition>

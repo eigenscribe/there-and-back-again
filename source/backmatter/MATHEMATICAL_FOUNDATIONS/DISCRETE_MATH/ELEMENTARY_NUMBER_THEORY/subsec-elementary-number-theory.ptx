@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<subsection xml:id="subsec-elementary-number-theory" xmlns:xi="http://www.w3.org/2001/XInclude">
+  <title>Elementary Number Theory</title>
+
+  <introduction>
+    <p>
+      <term>Elementary number theory</term> investigates the properties of the integers <m>\mathbb{Z}</m>. In
+      particular, much focus is given to divisibility, prime factorization, and modular arithmetic.
+    </p>
+  </introduction>
+
+  <xi:include href="PRIMES_AND_COMPOSITE_NUMBERS/subsub-prime-and-composite-numbers.ptx" />
+
+ </subsection>

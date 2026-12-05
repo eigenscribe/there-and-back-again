@@ -8,6 +8,6 @@
   </introduction>
 
   <xi:include href="SETS_AND_COMBINATORICS/subsec-sets-and-combinatorics.ptx" />
-  <xi:include href="PRIMES/subsec-primes.ptx" />
+  <xi:include href="ELEMENTARY_NUMBER_THEORY/subsec-elementary-number-theory.ptx" />
 
  </section>
