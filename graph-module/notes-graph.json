@@ -546,7 +546,7 @@
       "title": ":ember: Choosing Discrete Bounds on \\mathbb{Z}",
       "url": "convention-heuristic-discrete-bounds.html",
       "tags": [],
-      "description": "When working over discrete domains (e.g., \\mathbb{Z}), consecutive have no elements in between them. We can formulate...",
+      "description": "Over the integers, consecutive integers have no integers between them. In particular, for integers n and i, n > i is ...",
       "group": "backmatter",
       "color": "#9013fe",
       "tag_type": "convention"

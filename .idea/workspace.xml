@@ -8,17 +8,10 @@
     <option name="autoReloadType" value="SELECTIVE" />
   </component>
   <component name="ChangeListManager">
-    <list default="true" id="fa07a48c-03ad-45f3-9be9-8bf3bded96f5" name="Changes" comment="clarified natural and positive integer notation&#10;&#10;Corrected the definition of nonnegative integers and linked prime definitions to the natural-number convention, noting that some sources include zero in ℕ. Refreshed IDE workspace metadata.">
-      <change afterPath="$PROJECT_DIR$/source/backmatter/MATHEMATICAL_FOUNDATIONS/DISCRETE_MATH/SETS_AND_COMBINATORICS/CONVENTIONS/conventions-discrete-bounds.ptx" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/source/backmatter/MATHEMATICAL_FOUNDATIONS/DISCRETE_MATH/SETS_AND_COMBINATORICS/CONVENTIONS/para-conventions.ptx" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/source/backmatter/MATHEMATICAL_FOUNDATIONS/DISCRETE_MATH/SETS_AND_COMBINATORICS/TERMINOLOGY/ass-key-terms.ptx" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/source/backmatter/MATHEMATICAL_FOUNDATIONS/DISCRETE_MATH/SETS_AND_COMBINATORICS/TERMINOLOGY/def-lists.ptx" afterDir="false" />
+    <list default="true" id="fa07a48c-03ad-45f3-9be9-8bf3bded96f5" name="Changes" comment="refined block heading styles and expanded set terminology&#10;&#10;Scoped semantic block heading styles to direct children and introduced a pink-purple gradient for remarks. Added key set terms, a list definition, and a convention for discrete bounds; refreshed graph metadata and IDE workspace configuration.">
+      <change afterPath="$PROJECT_DIR$/source/meta/CHEAT-SHEETS/PRETEXT/BLOCKS/remark-like-blocks-table.png" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/assets/elements/asides.css" beforeDir="false" afterPath="$PROJECT_DIR$/assets/elements/asides.css" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/assets/elements/theme-variables.css" beforeDir="false" afterPath="$PROJECT_DIR$/assets/elements/theme-variables.css" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/graph-module/notes-graph.json" beforeDir="false" afterPath="$PROJECT_DIR$/graph-module/notes-graph.json" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/source/backmatter/MATHEMATICAL_FOUNDATIONS/DISCRETE_MATH/SETS_AND_COMBINATORICS/para-terminology.ptx" beforeDir="false" afterPath="$PROJECT_DIR$/source/backmatter/MATHEMATICAL_FOUNDATIONS/DISCRETE_MATH/SETS_AND_COMBINATORICS/TERMINOLOGY/para-terminology.ptx" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/source/backmatter/MATHEMATICAL_FOUNDATIONS/DISCRETE_MATH/SETS_AND_COMBINATORICS/subsec-sets-and-combinatorics.ptx" beforeDir="false" afterPath="$PROJECT_DIR$/source/backmatter/MATHEMATICAL_FOUNDATIONS/DISCRETE_MATH/SETS_AND_COMBINATORICS/subsec-sets-and-combinatorics.ptx" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/source/backmatter/MATHEMATICAL_FOUNDATIONS/DISCRETE_MATH/SETS_AND_COMBINATORICS/CONVENTIONS/convention-heuristic-discrete-bounds.ptx" beforeDir="false" afterPath="$PROJECT_DIR$/source/backmatter/MATHEMATICAL_FOUNDATIONS/DISCRETE_MATH/SETS_AND_COMBINATORICS/CONVENTIONS/convention-heuristic-discrete-bounds.ptx" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
@@ -50,61 +43,61 @@
   </component>
   <component name="NextEditCompletionFeaturesState">
     <decayedCancelled>
-      <entry key="MS100" value="1.0" />
-      <entry key="MS500" value="1.0000273902779275" />
-      <entry key="S2" value="1.076935653088245" />
-      <entry key="S5" value="1.465849724268929" />
-      <entry key="S10" value="1.9340005256766872" />
-      <entry key="S30" value="2.8622510554487057" />
-      <entry key="S60" value="5.0251417657031" />
-      <entry key="M2" value="10.244643314608084" />
-      <entry key="M5" value="22.25703014470834" />
-      <entry key="M10" value="52.714819867607304" />
-      <entry key="M15" value="91.19080606056264" />
-      <entry key="M30" value="210.32315972714358" />
-      <entry key="H1" value="465.4344661142843" />
-      <entry key="H2" value="1022.2240868600024" />
-      <entry key="H4" value="2093.313372859024" />
-      <entry key="D1" value="7896.426218937153" />
-      <entry key="W1" value="28432.222805314228" />
+      <entry key="MS100" value="1.0015430494372337" />
+      <entry key="MS500" value="1.2756407062192086" />
+      <entry key="S2" value="2.428009268977873" />
+      <entry key="S5" value="5.26406090462526" />
+      <entry key="S10" value="8.8295001396924" />
+      <entry key="S30" value="18.51961235509316" />
+      <entry key="S60" value="31.034899124209694" />
+      <entry key="M2" value="51.66904426119125" />
+      <entry key="M5" value="91.38331321246164" />
+      <entry key="M10" value="129.55959158237388" />
+      <entry key="M15" value="163.90453878890423" />
+      <entry key="M30" value="272.9255721888495" />
+      <entry key="H1" value="516.5284333973476" />
+      <entry key="H2" value="1060.9492382645458" />
+      <entry key="H4" value="2127.772100458171" />
+      <entry key="D1" value="7976.916219933136" />
+      <entry key="W1" value="28551.772532951472" />
     </decayedCancelled>
     <decayedSelected>
-      <entry key="MS100" value="0.0" />
-      <entry key="MS500" value="1.170980920146584E-143" />
-      <entry key="S2" value="1.8498540072180554E-36" />
-      <entry key="S5" value="5.09160825433495E-15" />
-      <entry key="S10" value="7.13555061248601E-8" />
-      <entry key="S30" value="0.00414771744852643" />
-      <entry key="S60" value="0.06440277714993908" />
-      <entry key="M2" value="0.25382160843894247" />
-      <entry key="M5" value="0.5959999395416589" />
-      <entry key="M10" value="0.8992046500730482" />
-      <entry key="M15" value="1.1332398838194035" />
-      <entry key="M30" value="1.9001663557776896" />
-      <entry key="H1" value="3.8307493803432933" />
-      <entry key="H2" value="6.800206125679354" />
-      <entry key="H4" value="9.759495100236364" />
-      <entry key="D1" value="16.176621890001975" />
-      <entry key="W1" value="53.360881617619185" />
+      <entry key="MS100" value="7.138490214052311E-200" />
+      <entry key="MS500" value="1.4815669235983691E-40" />
+      <entry key="S2" value="1.1032662132619674E-10" />
+      <entry key="S5" value="1.0400928894956867E-4" />
+      <entry key="S10" value="0.010198494445238893" />
+      <entry key="S30" value="0.21685961773543144" />
+      <entry key="S60" value="0.46568191165354816" />
+      <entry key="M2" value="0.6825730955733229" />
+      <entry key="M5" value="0.8898514257808716" />
+      <entry key="M10" value="1.1334523490928134" />
+      <entry key="M15" value="1.3760276184051667" />
+      <entry key="M30" value="2.1394642339844356" />
+      <entry key="H1" value="3.9863648535266623" />
+      <entry key="H2" value="7.010512833780126" />
+      <entry key="H4" value="10.177003167106047" />
+      <entry key="D1" value="17.011945532592893" />
+      <entry key="W1" value="54.283116135742226" />
     </decayedSelected>
     <decayedShown>
-      <entry key="MS100" value="0.9794202975869268" />
-      <entry key="MS500" value="0.9958761005655994" />
-      <entry key="S2" value="1.0751819567926886" />
-      <entry key="S5" value="1.4639181180994083" />
-      <entry key="S10" value="1.9324093404434728" />
-      <entry key="S30" value="2.86520660234497" />
-      <entry key="S60" value="5.0859457083610735" />
-      <entry key="M2" value="10.491961928150896" />
-      <entry key="M5" value="22.846703384863204" />
-      <entry key="M10" value="53.60831542639422" />
-      <entry key="M15" value="92.31861295052724" />
-      <entry key="M30" value="212.21822448581938" />
-      <entry key="H1" value="469.2602009466524" />
-      <entry key="H2" value="1029.0195868271705" />
-      <entry key="H4" value="2103.0687567505615" />
-      <entry key="D1" value="7912.600403142972" />
-      <entry key="W1" value="28485.582513595487" />
+      <entry key="MS100" value="0.9607443112847477" />
+      <entry key="MS500" value="1.2650708152473948" />
+      <entry key="S2" value="2.4227501381736403" />
+      <entry key="S5" value="5.259345132092471" />
+      <entry key="S10" value="8.831006064674492" />
+      <entry key="S30" value="18.69416940881188" />
+      <entry key="S60" value="31.453925344953376" />
+      <entry key="M2" value="52.316651109435654" />
+      <entry key="M5" value="92.25486044350292" />
+      <entry key="M10" value="130.68192588425734" />
+      <entry key="M15" value="165.27179165511353" />
+      <entry key="M30" value="275.0584388524708" />
+      <entry key="H1" value="520.5091100971034" />
+      <entry key="H2" value="1067.9546990066867" />
+      <entry key="H4" value="2137.9447906888104" />
+      <entry key="D1" value="7993.92567798016" />
+      <entry key="W1" value="28606.054466805108" />
     </decayedShown>
   </component>
   <component name="ProjectColorInfo">{
@@ -217,14 +210,6 @@
       <option name="number" value="Default" />
       <option name="presentableId" value="Default" />
       <updated>1780235566204</updated>
-    </task>
-    <task id="LOCAL-00280" summary="reduyced glow on math equations">
-      <option name="closed" value="true" />
-      <created>1789891886419</created>
-      <option name="number" value="00280" />
-      <option name="presentableId" value="LOCAL-00280" />
-      <option name="project" value="LOCAL" />
-      <updated>1789891886419</updated>
     </task>
     <task id="LOCAL-00281" summary="reduced glow on math equations">
       <option name="closed" value="true" />
@@ -610,7 +595,15 @@
       <option name="project" value="LOCAL" />
       <updated>1796492384125</updated>
     </task>
-    <option name="localTasksCounter" value="329" />
+    <task id="LOCAL-00329" summary="refined block heading styles and expanded set terminology&#10;&#10;Scoped semantic block heading styles to direct children and introduced a pink-purple gradient for remarks. Added key set terms, a list definition, and a convention for discrete bounds; refreshed graph metadata and IDE workspace configuration.">
+      <option name="closed" value="true" />
+      <created>1796499257150</created>
+      <option name="number" value="00329" />
+      <option name="presentableId" value="LOCAL-00329" />
+      <option name="project" value="LOCAL" />
+      <updated>1796499257150</updated>
+    </task>
+    <option name="localTasksCounter" value="330" />
     <servers />
   </component>
   <component name="TypeScriptGeneratedFilesManager">
@@ -628,7 +621,6 @@
     </option>
   </component>
   <component name="VcsManagerConfiguration">
-    <MESSAGE value="Removed &quot;Concept Pipeline&quot; and related components; added &quot;Sets and Combinatorics&quot; subsection and streamlined references in &quot;Discrete Math&quot; section. Updated graph-module metadata and workspace configuration." />
     <MESSAGE value="Streamlined &quot;Discrete Math&quot; section by adding &quot;Sets and Combinatorics&quot; subsection and removing &quot;Concept Pipeline&quot; components. Updated graph-module metadata, workspace configuration, and tags." />
     <MESSAGE value="Streamlined &quot;Discrete Math&quot; section with a new &quot;Sets and Combinatorics&quot; subsection, removed &quot;Concept Pipeline&quot; components, and updated metadata, workspace configuration, and tags." />
     <MESSAGE value="added trig identities" />
@@ -653,6 +645,7 @@
     <MESSAGE value="clarified Cl(0,1) basis and matrix representation&#10;&#10;Moved the complex-number identification into the overview and presented the left-regular matrices for the basis and a general element together. Standardized matrix notation in the wedge-product and nilpotent examples, and refreshed IDE workspace metadata." />
     <MESSAGE value="documented prime numbers and prime powers&#10;&#10;Added definitions for primes and prime powers and included them in discrete mathematics. Removed the discrete structures nomenclature files and refreshed graph and IDE workspace metadata." />
     <MESSAGE value="clarified natural and positive integer notation&#10;&#10;Corrected the definition of nonnegative integers and linked prime definitions to the natural-number convention, noting that some sources include zero in ℕ. Refreshed IDE workspace metadata." />
-    <option name="LAST_COMMIT_MESSAGE" value="clarified natural and positive integer notation&#10;&#10;Corrected the definition of nonnegative integers and linked prime definitions to the natural-number convention, noting that some sources include zero in ℕ. Refreshed IDE workspace metadata." />
+    <MESSAGE value="refined block heading styles and expanded set terminology&#10;&#10;Scoped semantic block heading styles to direct children and introduced a pink-purple gradient for remarks. Added key set terms, a list definition, and a convention for discrete bounds; refreshed graph metadata and IDE workspace configuration." />
+    <option name="LAST_COMMIT_MESSAGE" value="refined block heading styles and expanded set terminology&#10;&#10;Scoped semantic block heading styles to direct children and introduced a pink-purple gradient for remarks. Added key set terms, a list definition, and a convention for discrete bounds; refreshed graph metadata and IDE workspace configuration." />
   </component>
 </project>

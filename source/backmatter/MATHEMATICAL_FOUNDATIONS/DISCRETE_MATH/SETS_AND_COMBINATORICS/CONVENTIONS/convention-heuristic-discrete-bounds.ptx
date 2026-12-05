@@ -4,25 +4,42 @@
   <title>:ember: Choosing Discrete Bounds on <m>\mathbb{Z}</m></title>
 
   <p>
-    When working over discrete domains (e.g., <m>\mathbb{Z}</m>), consecutive have no elements in
-    between them. We can formulate this as
+    Over the integers, consecutive integers have no integers between them. In particular, for integers
+    <m>n</m> and <m>i</m>, <m>n &gt; i</m> is equivalent to <m>n \geq i+1</m>.
   </p>
   <assemblage>
     <title>Heuristic</title>
     <p>
       Use the following heuristic when choosing notation:
-      <il>
-        <li><alert>Strict bounds notation:</alert></li>
-        <li><alert>Inclusive bounds notation:</alert></li>
-      </il>
+      <dl>
+        <li>
+          <title><em>Strict bounds notation</em></title>
+          <p>
+            e.g., <m>n &gt; i</m>.
+          </p>
+          <p>
+            Use this notation to emphasize that the boundary value <m>i</m> is excluded.
+          </p>
+        </li>
+        <li>
+          <title><em>Inclusive bounds notation</em></title>
+          <p>
+            e.g., <m>n \geq i+1</m>.
+          </p>
+          <p>
+            Use this notation to emphasize the included lower endpoint, such as when specifying a starting index.
+          </p>
+        </li>
+      </dl>
     </p>
   </assemblage>
 
   <example>
-    <title>Set <m>i=1 \implies j=2</m></title>
+    <title>Integers greater than 1</title>
 
     <p>
-      If we set <m>i=1</m> this gives us <m>j=2</m> and <md>\mathbb{Z}_{>1}=\mathbb{Z}_{\geq 2} \, .</md>
+      For integers <m>n</m>, <m>n &gt; 1</m> is equivalent to <m>n \geq 2</m>. Thus,
     </p>
+    <me>\mathbb{Z}_{&gt;1}=\mathbb{Z}_{\geq 2}\,.</me>
   </example>
 </convention>
