@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+
+<paragraphs xml:id="para-prime-powers" xmlns:xi="http://ww.w3.org/2001/XInclude">
+
+  <definition xml:id="def-prime-powers">
+    <title>Prime Powers</title>
+    <idx>prime powers</idx>
+
+    <statement>
+      <p>
+        Unless otherwise specified, we will use the standard set-theoretic definition of <term>prime powers</term>:
+      </p>
+      <md>
+        \{p^k : p \in \mathcal{P}, \, k\in \mathbb{Z}^+\}
+      </md>
+    </statement>
+    <note>
+      <title>Note on <m>k=0</m></title>
+      <p>
+        Restricting <m>k</m> to positive integers <m>\mathbb{Z}^+</m> (i.e., <m>k\geq 1</m>) explicitly excludes
+        <m>p^0=1</m> from the set.Always make sure to reconcile any cross references that define the prime powers using
+        <m>k\in\mathbb{N}</m>.
+      </p>
+    </note>
+  </definition>
+
+</paragraphs>

@@ -7,6 +7,7 @@
     <!-- insert intro here -->
   </introduction>
 
-  <xi:include href="SETS_AND_COMBINATORICS/subsec-sets-and-combinatorics.ptx"/>
+  <xi:include href="SETS_AND_COMBINATORICS/subsec-sets-and-combinatorics.ptx" />
+  <xi:include href="PRIMES/subsec-primes.ptx" />
 
  </section>

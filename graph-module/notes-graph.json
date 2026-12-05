@@ -485,6 +485,40 @@
       "tag_type": "section"
     },
     {
+      "id": "def-prime-powers",
+      "title": "Prime Powers",
+      "url": "para-prime-powers.html#def-prime-powers",
+      "tags": [
+        "prime powers"
+      ],
+      "description": "Unless otherwise specified, we will use the standard set-theoretic definition of prime powers:",
+      "group": "backmatter",
+      "color": "#9013fe",
+      "tag_type": "definition"
+    },
+    {
+      "id": "def-set-of-primes",
+      "title": "Set of Primes",
+      "url": "para-primes.html#def-set-of-primes",
+      "tags": [
+        "primes"
+      ],
+      "description": "In :logo: There and Back Again, we use the define the set of primes \\mathcal{P} as the set of integers greater than 1...",
+      "group": "backmatter",
+      "color": "#9013fe",
+      "tag_type": "definition"
+    },
+    {
+      "id": "subsec-primes",
+      "title": "Prime Numbers",
+      "url": "subsec-primes.html",
+      "tags": [],
+      "description": "",
+      "group": "backmatter",
+      "color": "#9013fe",
+      "tag_type": "subsection"
+    },
+    {
       "id": "def-set",
       "title": "Set",
       "url": "para-sets-and-combinatorics-terminology.html#def-set",
@@ -517,30 +551,6 @@
       "title": "Sets and Combinatorics",
       "url": "subsec-sets-and-combinatorics.html",
       "tags": [],
-      "description": "",
-      "group": "backmatter",
-      "color": "#9013fe",
-      "tag_type": "subsection"
-    },
-    {
-      "id": "sec-discrete-structures-nomenclature",
-      "title": "Nomenclature",
-      "url": "sec-discrete-structures-nomenclature.html",
-      "tags": [],
-      "description": "",
-      "group": "backmatter",
-      "color": "#9013fe",
-      "tag_type": "section"
-    },
-    {
-      "id": "subsec-structures",
-      "title": "Discrete Structures Notation",
-      "url": "subsec-structures.html",
-      "tags": [
-        "lists",
-        "sequences",
-        "sets"
-      ],
       "description": "",
       "group": "backmatter",
       "color": "#9013fe",
