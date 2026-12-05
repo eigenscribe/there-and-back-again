@@ -169,7 +169,7 @@
   }
 
   .ptx-content .displaymath {
-    padding: 1rem !important;
+    padding: 0.5rem !important;
     overflow-x: auto !important;
     overflow-y: visible !important;
     max-width: 100% !important;

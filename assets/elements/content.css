@@ -597,22 +597,24 @@ body.pretext textarea {
 .ptx-content .displaymath {
   color: var(--color-math) !important;
   -webkit-text-fill-color: currentColor !important;
-  background: rgba(0, 0, 0, 0.2) !important; /* Darker background for contrast */
-  border: 1px solid rgba(0, 176, 245, 0.25); /* Subtle border */
-  border-radius: var(--radius-md);
-  padding: var(--space-xl) !important;
-  margin: var(--space-xl) 0 !important;
+  background: linear-gradient(135deg, rgba(20, 181, 255, 0.12), rgba(121, 82, 245, 0.08)) !important;
+  border: 1px solid rgba(112, 224, 255, 0.35);
+  border-radius: var(--radius-lg);
+  padding: 0.8rem !important;
+  margin: 0.8rem 0 !important;
   overflow-x: auto !important;
   overflow-y: visible !important;
   max-width: 100% !important;
-  transition: all 0.3s ease;
-  backdrop-filter: blur(2px); /* Subtle glass effect */
+  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.18), inset 0 1px 0 rgba(255, 255, 255, 0.12);
+  transition: background 0.3s ease, border-color 0.3s ease, box-shadow 0.3s ease;
+  -webkit-backdrop-filter: blur(12px) saturate(140%);
+  backdrop-filter: blur(12px) saturate(140%);
 }
 
 .ptx-content .displaymath:hover {
-  background: rgba(0, 0, 0, 0.25) !important;
-  border-color: rgba(0, 176, 245, 0.4);
-  box-shadow: 0 0 15px rgba(20, 181, 255, 0.1);
+  background: linear-gradient(135deg, rgba(20, 181, 255, 0.17), rgba(121, 82, 245, 0.12)) !important;
+  border-color: rgba(112, 224, 255, 0.5);
+  box-shadow: 0 10px 28px rgba(20, 181, 255, 0.16), inset 0 1px 0 rgba(255, 255, 255, 0.16);
 }
 
 .ptx-content mjx-container,
@@ -648,12 +650,12 @@ mjx-container * {
 
 /* Golden Ratio Spacing for Math */
 .ptx-content mjx-container[display="true"] {
-  margin-top: var(--space-xl) !important;
-  margin-bottom: var(--space-xl) !important;
+  margin-top: 0.8rem !important;
+  margin-bottom: 0.8rem !important;
 }
 
 .ptx-content .displaymath mjx-container {
-  padding: var(--space-md) 0 !important;
+  padding: 0.3rem 0 !important;
 }
 
 /* Inline Math */
