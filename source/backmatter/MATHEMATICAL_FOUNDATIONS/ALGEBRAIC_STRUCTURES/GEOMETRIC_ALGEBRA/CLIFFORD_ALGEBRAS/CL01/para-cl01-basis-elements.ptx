@@ -1,0 +1,59 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<paragraphs xml:id="para-cl01-basis-elements" xmlns:xi="http://www.w3.org/2001/XInclude">
+  <title>Basis Elements of <m>\mathrm{Cl}(0,1)</m></title>
+
+  <dl>
+    <li>
+      <title><m>\{ 1 \}</m></title>
+      <p>
+        Grade-0 object (scalar).
+      </p>
+      <p>
+        Corresponds to the real part <m>a</m> of a complex number <m>z = a + ib</m>.
+      </p>
+      <p>
+        <em>Matrix Form:</em> Represented by the <m>2 \times 2</m> real identity matrix:
+        <md>\mathbf{1} \equiv \begin{pmatrix} 1 &amp; 0 \\ 0 &amp; 1 \end{pmatrix}</md>
+      </p>
+    </li>
+
+    <li>
+      <title><m>\{ \mathbf{e}_1 \}</m></title>
+      <p>
+        Grade-1 object (1-vector) satisfying <m>\mathbf{e}_1^2 = -1</m>.
+      </p>
+      <p>
+        Since <m>i^2=-1</m> as well, we can identify <m>\mathbf{e}_1</m> with the imaginary unit <m>i</m>.
+        Thus <m>a+b\mathbf{e}_1</m> corresponds to the complex number <m>a+ib</m>.
+      </p>
+      <!--
+      <p>
+        <em>Vector Form:</em> The underlying vector space <m>\mathbb{R}^{0,1}</m> is <m>1</m>-dimensional,
+        with <m>\mathbf{e}_1</m> as its unit basis vector, so its coordinate in this vector basis is
+        <m>\begin{pmatrix} 1 \end{pmatrix}</m>. The full algebra <m>\mathrm{Cl}(0,1)</m> is
+        <m>2</m>-dimensional, with basis <m>\{1,\mathbf{e}_1\}</m>; in that algebra basis, the coordinates
+        of <m>\mathbf{e}_1</m> are <m>\begin{pmatrix} 0 \\ 1 \end{pmatrix}</m>.
+      </p>
+      -->
+      <p>
+        <em>Matrix Form:</em> Left multiplication by <m>\mathbf{e}_1</m> sends
+        <m>a+b\mathbf{e}_1</m> to <m>-b+a\mathbf{e}_1</m>. Therefore, relative to the algebra basis
+        <m>\{1,\mathbf{e}_1\}</m>, it is represented by the <m>2 \times 2</m> real matrix
+        <md>\mathbf{e}_1 \equiv \begin{pmatrix} 0 &amp; -1 \\ 1 &amp; 0 \end{pmatrix}</md>.
+      </p>
+    </li>
+  </dl>
+
+  <assemblage>
+    <title>:logo: Always Remember and Never Forget</title>
+
+    <p>
+      Any complex number <m>z\in \mathbb{C}</m> can be written as <m>z=a+b\mathbf{e}_1</m>, which maps to the matrix:
+      <md>
+        z \equiv \begin{pmatrix} a &amp; -b \\ b &amp; a \end{pmatrix}
+      </md>
+    </p>
+  </assemblage>
+
+</paragraphs>

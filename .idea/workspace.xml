@@ -8,14 +8,10 @@
     <option name="autoReloadType" value="SELECTIVE" />
   </component>
   <component name="ChangeListManager">
-    <list default="true" id="fa07a48c-03ad-45f3-9be9-8bf3bded96f5" name="Changes" comment="Add assemblage demo to PreTeXt XML elements cheat sheet&#10;&#10;Move the rendered assemblage example into its own included page, refine the document-structure overview, and refresh IDE workspace metadata.">
-      <change beforePath="$PROJECT_DIR$/.idea/misc.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/misc.xml" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/.idea/there-and-back-again.iml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/there-and-back-again.iml" afterDir="false" />
+    <list default="true" id="fa07a48c-03ad-45f3-9be9-8bf3bded96f5" name="Changes" comment="clarified Clifford algebra notation and Euclidean signature&#10;&#10;Standardized the 3D Euclidean algebra as Cl(3), documented Cl(p,q,r) for null elements, and renamed its source files. Refreshed graph metadata and updated IDE SDK settings to Python 3.14.">
+      <change afterPath="$PROJECT_DIR$/source/backmatter/MATHEMATICAL_FOUNDATIONS/ALGEBRAIC_STRUCTURES/GEOMETRIC_ALGEBRA/CLIFFORD_ALGEBRAS/CL01/para-cl01-basis-elements.ptx" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/source/backmatter/MATHEMATICAL_FOUNDATIONS/ALGEBRAIC_STRUCTURES/GEOMETRIC_ALGEBRA/CLIFFORD_ALGEBRAS/CL01/subsubsec-cl01.ptx" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/graph-module/notes-graph.json" beforeDir="false" afterPath="$PROJECT_DIR$/graph-module/notes-graph.json" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/source/backmatter/MATHEMATICAL_FOUNDATIONS/ALGEBRAIC_STRUCTURES/GEOMETRIC_ALGEBRA/CLIFFORD_ALGEBRAS/CL30/para-cl30-basis-elements.ptx" beforeDir="false" afterPath="$PROJECT_DIR$/source/backmatter/MATHEMATICAL_FOUNDATIONS/ALGEBRAIC_STRUCTURES/GEOMETRIC_ALGEBRA/CLIFFORD_ALGEBRAS/CL3/para-cl30-basis-elements.ptx" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/source/backmatter/MATHEMATICAL_FOUNDATIONS/ALGEBRAIC_STRUCTURES/GEOMETRIC_ALGEBRA/CLIFFORD_ALGEBRAS/CL30/para-ga-hodge-dual.ptx" beforeDir="false" afterPath="$PROJECT_DIR$/source/backmatter/MATHEMATICAL_FOUNDATIONS/ALGEBRAIC_STRUCTURES/GEOMETRIC_ALGEBRA/CLIFFORD_ALGEBRAS/CL3/para-ga-hodge-dual.ptx" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/source/backmatter/MATHEMATICAL_FOUNDATIONS/ALGEBRAIC_STRUCTURES/GEOMETRIC_ALGEBRA/CLIFFORD_ALGEBRAS/CL30/subsubsec-cl30.ptx" beforeDir="false" afterPath="$PROJECT_DIR$/source/backmatter/MATHEMATICAL_FOUNDATIONS/ALGEBRAIC_STRUCTURES/GEOMETRIC_ALGEBRA/CLIFFORD_ALGEBRAS/CL3/subsubsec-cl3.ptx" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/source/backmatter/MATHEMATICAL_FOUNDATIONS/ALGEBRAIC_STRUCTURES/GEOMETRIC_ALGEBRA/CLIFFORD_ALGEBRAS/subsubsec-clifford-algebras.ptx" beforeDir="false" afterPath="$PROJECT_DIR$/source/backmatter/MATHEMATICAL_FOUNDATIONS/ALGEBRAIC_STRUCTURES/GEOMETRIC_ALGEBRA/CLIFFORD_ALGEBRAS/subsubsec-clifford-algebras.ptx" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
@@ -48,61 +44,61 @@
   </component>
   <component name="NextEditCompletionFeaturesState">
     <decayedCancelled>
-      <entry key="MS100" value="1.2717328131834207" />
-      <entry key="MS500" value="3.4959120566204436" />
-      <entry key="S2" value="8.828137401210615" />
-      <entry key="S5" value="12.944179257062244" />
-      <entry key="S10" value="16.613483299127218" />
-      <entry key="S30" value="24.867463824803135" />
-      <entry key="S60" value="32.71626991746503" />
-      <entry key="M2" value="49.901358284700784" />
-      <entry key="M5" value="101.592841985303" />
-      <entry key="M10" value="161.02194864229045" />
-      <entry key="M15" value="203.7241681714836" />
-      <entry key="M30" value="318.2486644285788" />
-      <entry key="H1" value="593.6035642549544" />
-      <entry key="H2" value="1185.5783991538267" />
-      <entry key="H4" value="2196.8876684203856" />
-      <entry key="D1" value="7401.841410995452" />
-      <entry key="W1" value="27532.843231365627" />
+      <entry key="MS100" value="1.0512403691212944" />
+      <entry key="MS500" value="2.0094137005376176" />
+      <entry key="S2" value="4.927082442894637" />
+      <entry key="S5" value="8.150791026526775" />
+      <entry key="S10" value="11.286826411243123" />
+      <entry key="S30" value="15.644986871696274" />
+      <entry key="S60" value="18.311913851352937" />
+      <entry key="M2" value="22.889556989195682" />
+      <entry key="M5" value="36.29268524465085" />
+      <entry key="M10" value="69.42223160160722" />
+      <entry key="M15" value="111.75312707618235" />
+      <entry key="M30" value="244.01613088858613" />
+      <entry key="H1" value="521.4977950288109" />
+      <entry key="H2" value="1106.8403524755884" />
+      <entry key="H4" value="2135.1878004892783" />
+      <entry key="D1" value="7459.522716244788" />
+      <entry key="W1" value="27664.92207578862" />
     </decayedCancelled>
     <decayedSelected>
-      <entry key="MS100" value="9.849590541047354E-166" />
-      <entry key="MS500" value="9.969735473468555E-34" />
-      <entry key="S2" value="5.619153666073747E-9" />
-      <entry key="S5" value="5.010353447109546E-4" />
-      <entry key="S10" value="0.022383818814289788" />
-      <entry key="S30" value="0.28182405575944564" />
-      <entry key="S60" value="0.530871034959947" />
-      <entry key="M2" value="0.7286089726046108" />
-      <entry key="M5" value="0.8810444221929146" />
-      <entry key="M10" value="0.9386396657892279" />
-      <entry key="M15" value="0.9586629325322762" />
-      <entry key="M30" value="0.9791137959557685" />
-      <entry key="H1" value="0.9904552049048806" />
-      <entry key="H2" value="1.0392599993912344" />
-      <entry key="H4" value="1.34335384948649" />
-      <entry key="D1" value="4.417193610397909" />
-      <entry key="W1" value="41.113052712688486" />
+      <entry key="MS100" value="4.098412603574747E-13" />
+      <entry key="MS500" value="0.0033306050459685813" />
+      <entry key="S2" value="0.2402319596152584" />
+      <entry key="S5" value="0.565265283562296" />
+      <entry key="S10" value="0.7518412622105118" />
+      <entry key="S30" value="0.9093031989079903" />
+      <entry key="S60" value="0.9535739084664808" />
+      <entry key="M2" value="0.9765112516491016" />
+      <entry key="M5" value="0.9924589900104722" />
+      <entry key="M10" value="1.0390935493751148" />
+      <entry key="M15" value="1.1211596923653133" />
+      <entry key="M30" value="1.3510127500015672" />
+      <entry key="H1" value="1.5935781845749746" />
+      <entry key="H2" value="1.804676991703495" />
+      <entry key="H4" value="2.182151701648481" />
+      <entry key="D1" value="5.324166190950553" />
+      <entry key="W1" value="41.988268171248215" />
     </decayedSelected>
     <decayedShown>
-      <entry key="MS100" value="1.2284311372665355" />
-      <entry key="MS500" value="3.471278490199517" />
-      <entry key="S2" value="8.812004730472601" />
-      <entry key="S5" value="12.935080688855123" />
-      <entry key="S10" value="16.627440161752634" />
-      <entry key="S30" value="25.136135515110315" />
-      <entry key="S60" value="33.235358523078624" />
-      <entry key="M2" value="50.620991073775556" />
-      <entry key="M5" value="102.46803154366626" />
-      <entry key="M10" value="161.95663796469984" />
-      <entry key="M15" value="204.67974038003985" />
-      <entry key="M30" value="319.22534816054923" />
-      <entry key="H1" value="594.591237633217" />
-      <entry key="H2" value="1186.6146650993076" />
-      <entry key="H4" value="2198.228121517808" />
-      <entry key="D1" value="7406.256517420763" />
-      <entry key="W1" value="27573.95517850804" />
+      <entry key="MS100" value="1.0007794874933806" />
+      <entry key="MS500" value="1.987527084057069" />
+      <entry key="S2" value="5.0294583194237665" />
+      <entry key="S5" value="8.564636548028725" />
+      <entry key="S10" value="11.930970497417185" />
+      <entry key="S30" value="16.508560331831834" />
+      <entry key="S60" value="19.24111113601078" />
+      <entry key="M2" value="23.85339964517158" />
+      <entry key="M5" value="37.27983132546463" />
+      <entry key="M10" value="70.45832611745807" />
+      <entry key="M15" value="112.87191387323529" />
+      <entry key="M30" value="245.36519292381507" />
+      <entry key="H1" value="523.089129574081" />
+      <entry key="H2" value="1108.6424111769898" />
+      <entry key="H4" value="2137.3672462839595" />
+      <entry key="D1" value="7464.844813216314" />
+      <entry key="W1" value="27706.909238021366" />
     </decayedShown>
   </component>
   <component name="ProjectColorInfo">{
@@ -215,14 +211,6 @@
       <option name="number" value="Default" />
       <option name="presentableId" value="Default" />
       <updated>1780235566204</updated>
-    </task>
-    <task id="LOCAL-00275" summary="reordered nodes in notes-graph for improved organization and corrected misplaced descriptions">
-      <option name="closed" value="true" />
-      <created>1789803960840</created>
-      <option name="number" value="00275" />
-      <option name="presentableId" value="LOCAL-00275" />
-      <option name="project" value="LOCAL" />
-      <updated>1789803960840</updated>
     </task>
     <task id="LOCAL-00276" summary="Refined CSS styling for mathematical elements by consolidating selectors, enhancing readability, and adding drop-shadow effects. Updated deployment workflow to include Python setup and dependency installation.">
       <option name="closed" value="true" />
@@ -608,7 +596,15 @@
       <option name="project" value="LOCAL" />
       <updated>1795763095272</updated>
     </task>
-    <option name="localTasksCounter" value="324" />
+    <task id="LOCAL-00324" summary="clarified Clifford algebra notation and Euclidean signature&#10;&#10;Standardized the 3D Euclidean algebra as Cl(3), documented Cl(p,q,r) for null elements, and renamed its source files. Refreshed graph metadata and updated IDE SDK settings to Python 3.14.">
+      <option name="closed" value="true" />
+      <created>1796466489432</created>
+      <option name="number" value="00324" />
+      <option name="presentableId" value="LOCAL-00324" />
+      <option name="project" value="LOCAL" />
+      <updated>1796466489433</updated>
+    </task>
+    <option name="localTasksCounter" value="325" />
     <servers />
   </component>
   <component name="TypeScriptGeneratedFilesManager">
@@ -626,9 +622,6 @@
     </option>
   </component>
   <component name="VcsManagerConfiguration">
-    <MESSAGE value="Added &quot;Symplectic Geometry&quot; section, updated &quot;Wedge Product and Angular Momentum&quot; references, integrated 2-Forms subsection, removed deprecated files, and adjusted graph-module entries." />
-    <MESSAGE value="concept stitching and updated the conventions" />
-    <MESSAGE value="added content to @para epistemic statement types" />
     <MESSAGE value="adding cells to @table-conceptual-dictionary.ptx" />
     <MESSAGE value="updated intro section for kuramoto and geometric bridge subsection" />
     <MESSAGE value="Refined workspace configuration and updated cached indexable files count." />
@@ -651,6 +644,9 @@
     <MESSAGE value="Upgrade PreTeXt to 2.57.0&#10;&#10;Update dependency requirements and lockfile, add the generated CodeChat configuration, and refresh IDE workspace metadata." />
     <MESSAGE value="Upgrade PreTeXt to 2.57.0 and configure external assets&#10;&#10;Update dependency pins and lockfile, move external asset configuration to `source/docinfo.ptx`, and revise equation and side-by-side markup. Document CSS builder audit steps, add the generated CodeChat configuration, and refresh IDE workspace metadata." />
     <MESSAGE value="Add assemblage demo to PreTeXt XML elements cheat sheet&#10;&#10;Move the rendered assemblage example into its own included page, refine the document-structure overview, and refresh IDE workspace metadata." />
-    <option name="LAST_COMMIT_MESSAGE" value="Add assemblage demo to PreTeXt XML elements cheat sheet&#10;&#10;Move the rendered assemblage example into its own included page, refine the document-structure overview, and refresh IDE workspace metadata." />
+    <MESSAGE value="documented Clifford algebra notation and convention&#10;&#10;Added standard notation for Clifford algebras and clarified the shorthand for positive-definite signatures. Updated graph metadata and IDE project configuration for Python 3.14." />
+    <MESSAGE value="expanded Clifford algebra notation and clarified Euclidean Cl(3)&#10;&#10;Document Cl(p,q,r) notation for generators that square to zero, and update the Clifford algebra section paths and graph metadata. Switch the IDE project SDK to Python 3.14." />
+    <MESSAGE value="clarified Clifford algebra notation and Euclidean signature&#10;&#10;Standardized the 3D Euclidean algebra as Cl(3), documented Cl(p,q,r) for null elements, and renamed its source files. Refreshed graph metadata and updated IDE SDK settings to Python 3.14." />
+    <option name="LAST_COMMIT_MESSAGE" value="clarified Clifford algebra notation and Euclidean signature&#10;&#10;Standardized the 3D Euclidean algebra as Cl(3), documented Cl(p,q,r) for null elements, and renamed its source files. Refreshed graph metadata and updated IDE SDK settings to Python 3.14." />
   </component>
 </project>
