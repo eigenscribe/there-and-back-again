@@ -42,7 +42,7 @@
         element that squares to <m>0</m>. We can write such an element as a <m>2\times 2</m> matrix
       </p>
       <md>
-        \epsilon := \begin{bmatrix} 0 &amp; 1 \\ 0 &amp; 0  \end{bmatrix} \, .
+        \epsilon := \begin{pmatrix} 0 &amp; 1 \\ 0 &amp; 0  \end{pmatrix} \, .
       </md>
     </example>
   </convention>

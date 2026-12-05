@@ -8,11 +8,10 @@
     <option name="autoReloadType" value="SELECTIVE" />
   </component>
   <component name="ChangeListManager">
-    <list default="true" id="fa07a48c-03ad-45f3-9be9-8bf3bded96f5" name="Changes" comment="clarified Clifford algebra notation and Euclidean signature&#10;&#10;Standardized the 3D Euclidean algebra as Cl(3), documented Cl(p,q,r) for null elements, and renamed its source files. Refreshed graph metadata and updated IDE SDK settings to Python 3.14.">
-      <change afterPath="$PROJECT_DIR$/source/backmatter/MATHEMATICAL_FOUNDATIONS/ALGEBRAIC_STRUCTURES/GEOMETRIC_ALGEBRA/CLIFFORD_ALGEBRAS/CL01/para-cl01-basis-elements.ptx" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/source/backmatter/MATHEMATICAL_FOUNDATIONS/ALGEBRAIC_STRUCTURES/GEOMETRIC_ALGEBRA/CLIFFORD_ALGEBRAS/CL01/subsubsec-cl01.ptx" afterDir="false" />
+    <list default="true" id="fa07a48c-03ad-45f3-9be9-8bf3bded96f5" name="Changes" comment="refined display math styling and spacing&#10;&#10;Added a glassy gradient treatment with updated borders, shadows, and hover effects. Reduced display math spacing and padding, including on mobile.">
       <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/source/backmatter/MATHEMATICAL_FOUNDATIONS/ALGEBRAIC_STRUCTURES/GEOMETRIC_ALGEBRA/CLIFFORD_ALGEBRAS/subsubsec-clifford-algebras.ptx" beforeDir="false" afterPath="$PROJECT_DIR$/source/backmatter/MATHEMATICAL_FOUNDATIONS/ALGEBRAIC_STRUCTURES/GEOMETRIC_ALGEBRA/CLIFFORD_ALGEBRAS/subsubsec-clifford-algebras.ptx" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/source/backmatter/MATHEMATICAL_FOUNDATIONS/ALGEBRAIC_STRUCTURES/GEOMETRIC_ALGEBRA/GRASSMANN_ALGEBRAS/para-wedge-product.ptx" beforeDir="false" afterPath="$PROJECT_DIR$/source/backmatter/MATHEMATICAL_FOUNDATIONS/ALGEBRAIC_STRUCTURES/GEOMETRIC_ALGEBRA/GRASSMANN_ALGEBRAS/para-wedge-product.ptx" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
@@ -44,61 +43,61 @@
   </component>
   <component name="NextEditCompletionFeaturesState">
     <decayedCancelled>
-      <entry key="MS100" value="1.0512403691212944" />
-      <entry key="MS500" value="2.0094137005376176" />
-      <entry key="S2" value="4.927082442894637" />
-      <entry key="S5" value="8.150791026526775" />
-      <entry key="S10" value="11.286826411243123" />
-      <entry key="S30" value="15.644986871696274" />
-      <entry key="S60" value="18.311913851352937" />
-      <entry key="M2" value="22.889556989195682" />
-      <entry key="M5" value="36.29268524465085" />
-      <entry key="M10" value="69.42223160160722" />
-      <entry key="M15" value="111.75312707618235" />
-      <entry key="M30" value="244.01613088858613" />
-      <entry key="H1" value="521.4977950288109" />
-      <entry key="H2" value="1106.8403524755884" />
-      <entry key="H4" value="2135.1878004892783" />
-      <entry key="D1" value="7459.522716244788" />
-      <entry key="W1" value="27664.92207578862" />
+      <entry key="MS100" value="4.474010283354855E-6" />
+      <entry key="MS500" value="0.0886111012801175" />
+      <entry key="S2" value="1.4082218333223373" />
+      <entry key="S5" value="4.617132699458331" />
+      <entry key="S10" value="8.560052234913298" />
+      <entry key="S30" value="18.94313885260579" />
+      <entry key="S60" value="28.240938562424912" />
+      <entry key="M2" value="42.01415883086471" />
+      <entry key="M5" value="78.78803435840669" />
+      <entry key="M10" value="126.46338913450948" />
+      <entry key="M15" value="171.94870984670234" />
+      <entry key="M30" value="306.5845240173424" />
+      <entry key="H1" value="583.7054512011792" />
+      <entry key="H2" value="1166.8569244202135" />
+      <entry key="H4" value="2198.667451757126" />
+      <entry key="D1" value="7553.201826789858" />
+      <entry key="W1" value="27778.11711985479" />
     </decayedCancelled>
     <decayedSelected>
-      <entry key="MS100" value="4.098412603574747E-13" />
-      <entry key="MS500" value="0.0033306050459685813" />
-      <entry key="S2" value="0.2402319596152584" />
-      <entry key="S5" value="0.565265283562296" />
-      <entry key="S10" value="0.7518412622105118" />
-      <entry key="S30" value="0.9093031989079903" />
-      <entry key="S60" value="0.9535739084664808" />
-      <entry key="M2" value="0.9765112516491016" />
-      <entry key="M5" value="0.9924589900104722" />
-      <entry key="M10" value="1.0390935493751148" />
-      <entry key="M15" value="1.1211596923653133" />
-      <entry key="M30" value="1.3510127500015672" />
-      <entry key="H1" value="1.5935781845749746" />
-      <entry key="H2" value="1.804676991703495" />
-      <entry key="H4" value="2.182151701648481" />
-      <entry key="D1" value="5.324166190950553" />
-      <entry key="W1" value="41.988268171248215" />
+      <entry key="MS100" value="1.0" />
+      <entry key="MS500" value="1.0" />
+      <entry key="S2" value="1.00000516289665" />
+      <entry key="S5" value="1.0078504984075145" />
+      <entry key="S10" value="1.1008175098708257" />
+      <entry key="S30" value="1.6805015897411284" />
+      <entry key="S60" value="2.154089141253445" />
+      <entry key="M2" value="2.565903782708472" />
+      <entry key="M5" value="3.2488013365841315" />
+      <entry key="M10" value="3.868647069087228" />
+      <entry key="M15" value="4.223683683641325" />
+      <entry key="M30" value="4.797831887318681" />
+      <entry key="H1" value="5.270809604452774" />
+      <entry key="H2" value="5.625005826633376" />
+      <entry key="H4" value="6.078702036134072" />
+      <entry key="D1" value="9.289451851174883" />
+      <entry key="W1" value="45.954467735878595" />
     </decayedSelected>
     <decayedShown>
-      <entry key="MS100" value="1.0007794874933806" />
-      <entry key="MS500" value="1.987527084057069" />
-      <entry key="S2" value="5.0294583194237665" />
-      <entry key="S5" value="8.564636548028725" />
-      <entry key="S10" value="11.930970497417185" />
-      <entry key="S30" value="16.508560331831834" />
-      <entry key="S60" value="19.24111113601078" />
-      <entry key="M2" value="23.85339964517158" />
-      <entry key="M5" value="37.27983132546463" />
-      <entry key="M10" value="70.45832611745807" />
-      <entry key="M15" value="112.87191387323529" />
-      <entry key="M30" value="245.36519292381507" />
-      <entry key="H1" value="523.089129574081" />
-      <entry key="H2" value="1108.6424111769898" />
-      <entry key="H4" value="2137.3672462839595" />
-      <entry key="D1" value="7464.844813216314" />
-      <entry key="W1" value="27706.909238021366" />
+      <entry key="MS100" value="6.655030626572333E-5" />
+      <entry key="MS500" value="0.23181833703561572" />
+      <entry key="S2" value="2.0205811826155826" />
+      <entry key="S5" value="5.439748016477235" />
+      <entry key="S10" value="9.531496024355537" />
+      <entry key="S30" value="20.504035335842623" />
+      <entry key="S60" value="30.302040838064613" />
+      <entry key="M2" value="44.519504312571875" />
+      <entry key="M5" value="82.00561402808336" />
+      <entry key="M10" value="130.3137782495801" />
+      <entry key="M15" value="176.15918629702747" />
+      <entry key="M30" value="311.3746361579245" />
+      <entry key="H1" value="588.9710938537798" />
+      <entry key="H2" value="1172.4778548468546" />
+      <entry key="H4" value="2204.742717363737" />
+      <entry key="D1" value="7562.489083495799" />
+      <entry key="W1" value="27824.070462887423" />
     </decayedShown>
   </component>
   <component name="ProjectColorInfo">{
@@ -211,22 +210,6 @@
       <option name="number" value="Default" />
       <option name="presentableId" value="Default" />
       <updated>1780235566204</updated>
-    </task>
-    <task id="LOCAL-00276" summary="Refined CSS styling for mathematical elements by consolidating selectors, enhancing readability, and adding drop-shadow effects. Updated deployment workflow to include Python setup and dependency installation.">
-      <option name="closed" value="true" />
-      <created>1789805085232</created>
-      <option name="number" value="00276" />
-      <option name="presentableId" value="LOCAL-00276" />
-      <option name="project" value="LOCAL" />
-      <updated>1789805085232</updated>
-    </task>
-    <task id="LOCAL-00277" summary="Added `prefig` as a dependency and updated IntelliJ workspace configuration files.">
-      <option name="closed" value="true" />
-      <created>1789805411955</created>
-      <option name="number" value="00277" />
-      <option name="presentableId" value="LOCAL-00277" />
-      <option name="project" value="LOCAL" />
-      <updated>1789805411955</updated>
     </task>
     <task id="LOCAL-00278" summary="corrected eta(x) entry in geometric dictionary">
       <option name="closed" value="true" />
@@ -604,7 +587,23 @@
       <option name="project" value="LOCAL" />
       <updated>1796466489433</updated>
     </task>
-    <option name="localTasksCounter" value="325" />
+    <task id="LOCAL-00325" summary="  &#10;documented the Cl(0,1) Clifford algebra&#10;&#10;Added its basis elements and matrix representation, relating the algebra to complex numbers, and included the subsection in the Clifford algebra overview. Refreshed IDE workspace metadata.">
+      <option name="closed" value="true" />
+      <created>1796469217355</created>
+      <option name="number" value="00325" />
+      <option name="presentableId" value="LOCAL-00325" />
+      <option name="project" value="LOCAL" />
+      <updated>1796469217355</updated>
+    </task>
+    <task id="LOCAL-00326" summary="refined display math styling and spacing&#10;&#10;Added a glassy gradient treatment with updated borders, shadows, and hover effects. Reduced display math spacing and padding, including on mobile.">
+      <option name="closed" value="true" />
+      <created>1796469416631</created>
+      <option name="number" value="00326" />
+      <option name="presentableId" value="LOCAL-00326" />
+      <option name="project" value="LOCAL" />
+      <updated>1796469416631</updated>
+    </task>
+    <option name="localTasksCounter" value="327" />
     <servers />
   </component>
   <component name="TypeScriptGeneratedFilesManager">
@@ -622,8 +621,6 @@
     </option>
   </component>
   <component name="VcsManagerConfiguration">
-    <MESSAGE value="adding cells to @table-conceptual-dictionary.ptx" />
-    <MESSAGE value="updated intro section for kuramoto and geometric bridge subsection" />
     <MESSAGE value="Refined workspace configuration and updated cached indexable files count." />
     <MESSAGE value="Added &quot;Quantum Computing&quot; appendix with &quot;Quantum Gates&quot; section, including &quot;Single Qubit Gates&quot; table; updated workspace configuration and graph-module references." />
     <MESSAGE value="added a discrete math section to the mathematical foundations appendix" />
@@ -647,6 +644,8 @@
     <MESSAGE value="documented Clifford algebra notation and convention&#10;&#10;Added standard notation for Clifford algebras and clarified the shorthand for positive-definite signatures. Updated graph metadata and IDE project configuration for Python 3.14." />
     <MESSAGE value="expanded Clifford algebra notation and clarified Euclidean Cl(3)&#10;&#10;Document Cl(p,q,r) notation for generators that square to zero, and update the Clifford algebra section paths and graph metadata. Switch the IDE project SDK to Python 3.14." />
     <MESSAGE value="clarified Clifford algebra notation and Euclidean signature&#10;&#10;Standardized the 3D Euclidean algebra as Cl(3), documented Cl(p,q,r) for null elements, and renamed its source files. Refreshed graph metadata and updated IDE SDK settings to Python 3.14." />
-    <option name="LAST_COMMIT_MESSAGE" value="clarified Clifford algebra notation and Euclidean signature&#10;&#10;Standardized the 3D Euclidean algebra as Cl(3), documented Cl(p,q,r) for null elements, and renamed its source files. Refreshed graph metadata and updated IDE SDK settings to Python 3.14." />
+    <MESSAGE value="  &#10;documented the Cl(0,1) Clifford algebra&#10;&#10;Added its basis elements and matrix representation, relating the algebra to complex numbers, and included the subsection in the Clifford algebra overview. Refreshed IDE workspace metadata." />
+    <MESSAGE value="refined display math styling and spacing&#10;&#10;Added a glassy gradient treatment with updated borders, shadows, and hover effects. Reduced display math spacing and padding, including on mobile." />
+    <option name="LAST_COMMIT_MESSAGE" value="refined display math styling and spacing&#10;&#10;Added a glassy gradient treatment with updated borders, shadows, and hover effects. Reduced display math spacing and padding, including on mobile." />
   </component>
 </project>

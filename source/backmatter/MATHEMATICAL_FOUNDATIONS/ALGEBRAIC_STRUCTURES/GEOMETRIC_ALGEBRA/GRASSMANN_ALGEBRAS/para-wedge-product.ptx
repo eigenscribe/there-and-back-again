@@ -18,8 +18,8 @@
         Given vectors in a 2D basis:
       </p>
       <md>
-        <mrow>\mathbf{a} \amp = a^1\mathbf{e}_1 + a^2\mathbf{e}_2 = \begin{bmatrix} a^1 \\ a^2 \end{bmatrix}</mrow>
-        <mrow>\mathbf{b} \amp = b^1\mathbf{e}_1 + b^2\mathbf{e}_2 = \begin{bmatrix} b^1 \\ b^2 \end{bmatrix}</mrow>
+        <mrow>\mathbf{a} \amp = a^1\mathbf{e}_1 + a^2\mathbf{e}_2 = \begin{pmatrix} a^1 \\ a^2 \end{pmatrix}</mrow>
+        <mrow>\mathbf{b} \amp = b^1\mathbf{e}_1 + b^2\mathbf{e}_2 = \begin{pmatrix} b^1 \\ b^2 \end{pmatrix}</mrow>
       </md>
       <!-- PREFIGURE IMAGE HERE -->
     </statement>

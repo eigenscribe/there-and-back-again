@@ -9,23 +9,12 @@
       <p>
         Grade-0 object (scalar).
       </p>
-      <p>
-        Corresponds to the real part <m>a</m> of a complex number <m>z = a + ib</m>.
-      </p>
-      <p>
-        <em>Matrix Form:</em> Represented by the <m>2 \times 2</m> real identity matrix:
-        <md>\mathbf{1} \equiv \begin{pmatrix} 1 &amp; 0 \\ 0 &amp; 1 \end{pmatrix}</md>
-      </p>
     </li>
 
     <li>
       <title><m>\{ \mathbf{e}_1 \}</m></title>
       <p>
         Grade-1 object (1-vector) satisfying <m>\mathbf{e}_1^2 = -1</m>.
-      </p>
-      <p>
-        Since <m>i^2=-1</m> as well, we can identify <m>\mathbf{e}_1</m> with the imaginary unit <m>i</m>.
-        Thus <m>a+b\mathbf{e}_1</m> corresponds to the complex number <m>a+ib</m>.
       </p>
       <!--
       <p>
@@ -36,12 +25,6 @@
         of <m>\mathbf{e}_1</m> are <m>\begin{pmatrix} 0 \\ 1 \end{pmatrix}</m>.
       </p>
       -->
-      <p>
-        <em>Matrix Form:</em> Left multiplication by <m>\mathbf{e}_1</m> sends
-        <m>a+b\mathbf{e}_1</m> to <m>-b+a\mathbf{e}_1</m>. Therefore, relative to the algebra basis
-        <m>\{1,\mathbf{e}_1\}</m>, it is represented by the <m>2 \times 2</m> real matrix
-        <md>\mathbf{e}_1 \equiv \begin{pmatrix} 0 &amp; -1 \\ 1 &amp; 0 \end{pmatrix}</md>.
-      </p>
     </li>
   </dl>
 
@@ -49,9 +32,12 @@
     <title>:logo: Always Remember and Never Forget</title>
 
     <p>
-      Any complex number <m>z\in \mathbb{C}</m> can be written as <m>z=a+b\mathbf{e}_1</m>, which maps to the matrix:
+      Relative to the ordered algebra basis <m>\{1,\mathbf{e}_1\}</m>, the left-regular representation
+      sends the basis elements and a general element to the following matrices:
       <md>
-        z \equiv \begin{pmatrix} a &amp; -b \\ b &amp; a \end{pmatrix}
+        1 \mapsto \begin{pmatrix} 1 &amp; 0 \\ 0 &amp; 1 \end{pmatrix}, \qquad
+        \mathbf{e}_1 \mapsto \begin{pmatrix} 0 &amp; -1 \\ 1 &amp; 0 \end{pmatrix}, \qquad
+        a+b\mathbf{e}_1 \mapsto \begin{pmatrix} a &amp; -b \\ b &amp; a \end{pmatrix}.
       </md>
     </p>
   </assemblage>
