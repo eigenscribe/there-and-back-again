@@ -9,11 +9,14 @@
   </component>
   <component name="ChangeListManager">
     <list default="true" id="fa07a48c-03ad-45f3-9be9-8bf3bded96f5" name="Changes" comment="Add assemblage demo to PreTeXt XML elements cheat sheet&#10;&#10;Move the rendered assemblage example into its own included page, refine the document-structure overview, and refresh IDE workspace metadata.">
+      <change beforePath="$PROJECT_DIR$/.idea/misc.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/misc.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/.idea/there-and-back-again.iml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/there-and-back-again.iml" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/source/meta/CHEAT-SHEETS/PRETEXT/BLOCKS/subsec-pretext-blocks.ptx" beforeDir="false" afterPath="$PROJECT_DIR$/source/meta/CHEAT-SHEETS/PRETEXT/BLOCKS/subsec-pretext-blocks.ptx" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/source/meta/CHEAT-SHEETS/PRETEXT/XML_ELEMENTS/para-assemblage-demo.ptx" beforeDir="false" afterPath="$PROJECT_DIR$/source/meta/CHEAT-SHEETS/PRETEXT/XML_ELEMENTS/para-assemblage-demo.ptx" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/source/meta/CHEAT-SHEETS/PRETEXT/XML_ELEMENTS/para-pretext-inline.ptx" beforeDir="false" afterPath="$PROJECT_DIR$/source/meta/CHEAT-SHEETS/PRETEXT/XML_ELEMENTS/para-pretext-inline.ptx" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/source/meta/CHEAT-SHEETS/PRETEXT/XML_ELEMENTS/subsec-pretext-xml-elements.ptx" beforeDir="false" afterPath="$PROJECT_DIR$/source/meta/CHEAT-SHEETS/PRETEXT/XML_ELEMENTS/subsec-pretext-xml-elements.ptx" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/graph-module/notes-graph.json" beforeDir="false" afterPath="$PROJECT_DIR$/graph-module/notes-graph.json" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/source/backmatter/MATHEMATICAL_FOUNDATIONS/ALGEBRAIC_STRUCTURES/GEOMETRIC_ALGEBRA/CLIFFORD_ALGEBRAS/CL30/para-cl30-basis-elements.ptx" beforeDir="false" afterPath="$PROJECT_DIR$/source/backmatter/MATHEMATICAL_FOUNDATIONS/ALGEBRAIC_STRUCTURES/GEOMETRIC_ALGEBRA/CLIFFORD_ALGEBRAS/CL3/para-cl30-basis-elements.ptx" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/source/backmatter/MATHEMATICAL_FOUNDATIONS/ALGEBRAIC_STRUCTURES/GEOMETRIC_ALGEBRA/CLIFFORD_ALGEBRAS/CL30/para-ga-hodge-dual.ptx" beforeDir="false" afterPath="$PROJECT_DIR$/source/backmatter/MATHEMATICAL_FOUNDATIONS/ALGEBRAIC_STRUCTURES/GEOMETRIC_ALGEBRA/CLIFFORD_ALGEBRAS/CL3/para-ga-hodge-dual.ptx" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/source/backmatter/MATHEMATICAL_FOUNDATIONS/ALGEBRAIC_STRUCTURES/GEOMETRIC_ALGEBRA/CLIFFORD_ALGEBRAS/CL30/subsubsec-cl30.ptx" beforeDir="false" afterPath="$PROJECT_DIR$/source/backmatter/MATHEMATICAL_FOUNDATIONS/ALGEBRAIC_STRUCTURES/GEOMETRIC_ALGEBRA/CLIFFORD_ALGEBRAS/CL3/subsubsec-cl3.ptx" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/source/backmatter/MATHEMATICAL_FOUNDATIONS/ALGEBRAIC_STRUCTURES/GEOMETRIC_ALGEBRA/CLIFFORD_ALGEBRAS/subsubsec-clifford-algebras.ptx" beforeDir="false" afterPath="$PROJECT_DIR$/source/backmatter/MATHEMATICAL_FOUNDATIONS/ALGEBRAIC_STRUCTURES/GEOMETRIC_ALGEBRA/CLIFFORD_ALGEBRAS/subsubsec-clifford-algebras.ptx" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
@@ -45,61 +48,61 @@
   </component>
   <component name="NextEditCompletionFeaturesState">
     <decayedCancelled>
-      <entry key="MS100" value="1.0004430794970434" />
-      <entry key="MS500" value="1.3147003292690576" />
-      <entry key="S2" value="3.0756496886875038" />
-      <entry key="S5" value="5.916622170698616" />
-      <entry key="S10" value="9.497465724433999" />
-      <entry key="S30" value="15.68567164759766" />
-      <entry key="S60" value="19.053017725432035" />
-      <entry key="M2" value="24.00607093620121" />
-      <entry key="M5" value="37.86244182462054" />
-      <entry key="M10" value="61.963459740112675" />
-      <entry key="M15" value="87.15975050562115" />
-      <entry key="M30" value="187.3941431228032" />
-      <entry key="H1" value="468.6465731895908" />
-      <entry key="H2" value="1067.6229047504196" />
-      <entry key="H4" value="2073.77335045723" />
-      <entry key="D1" value="7235.2562751780215" />
-      <entry key="W1" value="27339.163554090683" />
+      <entry key="MS100" value="1.2717328131834207" />
+      <entry key="MS500" value="3.4959120566204436" />
+      <entry key="S2" value="8.828137401210615" />
+      <entry key="S5" value="12.944179257062244" />
+      <entry key="S10" value="16.613483299127218" />
+      <entry key="S30" value="24.867463824803135" />
+      <entry key="S60" value="32.71626991746503" />
+      <entry key="M2" value="49.901358284700784" />
+      <entry key="M5" value="101.592841985303" />
+      <entry key="M10" value="161.02194864229045" />
+      <entry key="M15" value="203.7241681714836" />
+      <entry key="M30" value="318.2486644285788" />
+      <entry key="H1" value="593.6035642549544" />
+      <entry key="H2" value="1185.5783991538267" />
+      <entry key="H4" value="2196.8876684203856" />
+      <entry key="D1" value="7401.841410995452" />
+      <entry key="W1" value="27532.843231365627" />
     </decayedCancelled>
     <decayedSelected>
-      <entry key="MS100" value="0.0" />
-      <entry key="MS500" value="0.0" />
-      <entry key="S2" value="0.0" />
-      <entry key="S5" value="0.0" />
-      <entry key="S10" value="0.0" />
-      <entry key="S30" value="0.0" />
-      <entry key="S60" value="1.4432827836751362E-193" />
-      <entry key="M2" value="3.914778217236058E-97" />
-      <entry key="M5" value="3.375726752648856E-39" />
-      <entry key="M10" value="7.79309030162436E-20" />
-      <entry key="M15" value="2.2693078823938665E-13" />
-      <entry key="M30" value="6.692566537257024E-7" />
-      <entry key="H1" value="0.0011553480544975253" />
-      <entry key="H2" value="0.04900591213414561" />
-      <entry key="H4" value="0.36298928404983555" />
-      <entry key="D1" value="3.445064890798414" />
-      <entry key="W1" value="40.15895350386006" />
+      <entry key="MS100" value="9.849590541047354E-166" />
+      <entry key="MS500" value="9.969735473468555E-34" />
+      <entry key="S2" value="5.619153666073747E-9" />
+      <entry key="S5" value="5.010353447109546E-4" />
+      <entry key="S10" value="0.022383818814289788" />
+      <entry key="S30" value="0.28182405575944564" />
+      <entry key="S60" value="0.530871034959947" />
+      <entry key="M2" value="0.7286089726046108" />
+      <entry key="M5" value="0.8810444221929146" />
+      <entry key="M10" value="0.9386396657892279" />
+      <entry key="M15" value="0.9586629325322762" />
+      <entry key="M30" value="0.9791137959557685" />
+      <entry key="H1" value="0.9904552049048806" />
+      <entry key="H2" value="1.0392599993912344" />
+      <entry key="H4" value="1.34335384948649" />
+      <entry key="D1" value="4.417193610397909" />
+      <entry key="W1" value="41.113052712688486" />
     </decayedSelected>
     <decayedShown>
-      <entry key="MS100" value="0.9663584433000098" />
-      <entry key="MS500" value="1.3049346043145826" />
-      <entry key="S2" value="3.065453651017957" />
-      <entry key="S5" value="5.902186570173984" />
-      <entry key="S10" value="9.483727624358943" />
-      <entry key="S30" value="15.677945545443935" />
-      <entry key="S60" value="19.04843764893996" />
-      <entry key="M2" value="24.003328330811776" />
-      <entry key="M5" value="37.860947492587194" />
-      <entry key="M10" value="61.96240403374436" />
-      <entry key="M15" value="87.15878963811659" />
-      <entry key="M30" value="187.39272265538995" />
-      <entry key="H1" value="468.64529226775807" />
-      <entry key="H2" value="1067.6690512059083" />
-      <entry key="H4" value="2074.1335071902713" />
-      <entry key="D1" value="7238.69927027434" />
-      <entry key="W1" value="27379.32140561505" />
+      <entry key="MS100" value="1.2284311372665355" />
+      <entry key="MS500" value="3.471278490199517" />
+      <entry key="S2" value="8.812004730472601" />
+      <entry key="S5" value="12.935080688855123" />
+      <entry key="S10" value="16.627440161752634" />
+      <entry key="S30" value="25.136135515110315" />
+      <entry key="S60" value="33.235358523078624" />
+      <entry key="M2" value="50.620991073775556" />
+      <entry key="M5" value="102.46803154366626" />
+      <entry key="M10" value="161.95663796469984" />
+      <entry key="M15" value="204.67974038003985" />
+      <entry key="M30" value="319.22534816054923" />
+      <entry key="H1" value="594.591237633217" />
+      <entry key="H2" value="1186.6146650993076" />
+      <entry key="H4" value="2198.228121517808" />
+      <entry key="D1" value="7406.256517420763" />
+      <entry key="W1" value="27573.95517850804" />
     </decayedShown>
   </component>
   <component name="ProjectColorInfo">{
@@ -200,7 +203,8 @@
   <component name="SharedIndexes">
     <attachedChunks>
       <set>
-        <option value="bundled-python-sdk-73a66231627c-5bd6d13a2a75-com.jetbrains.pycharm.pro.sharedIndexes.bundled-PY-262.10968.92" />
+        <option value="bundled-js-predefined-d6986cc7102b-56aff7b04f6f-JavaScript-PY-263.7307.351" />
+        <option value="bundled-python-sdk-342d7f33e45b-e0583fc556d1-com.jetbrains.pycharm.pro.sharedIndexes.bundled-PY-263.7307.351" />
       </set>
     </attachedChunks>
   </component>

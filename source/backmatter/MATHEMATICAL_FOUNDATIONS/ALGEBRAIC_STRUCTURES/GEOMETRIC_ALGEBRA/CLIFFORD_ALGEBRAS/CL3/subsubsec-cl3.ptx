@@ -1,12 +1,12 @@
 <?xml version="1.0" encoding="UTF-8"?>
 
 <subsubsection xml:id="subsubsec-cl30" xmlns:xi="http://www.w3.org/2001/XInclude">
-  <title><m>\operatorname{Cl}(3,0)</m></title>
-  <idx><term><m>\operatorname{Cl}(3,0)</m></term></idx>
+  <title><m>\operatorname{Cl}(3)</m></title>
+  <idx><term><m>\operatorname{Cl}(3)</m></term></idx>
 
   <introduction>
     <p>
-      Clifford algebra of 3D Euclidean space.
+      Clifford algebra of 3D Euclidean space. Also defines <term>The Algebra of Physical Space</term>.
     </p>
   </introduction>
 

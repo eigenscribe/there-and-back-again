@@ -26,12 +26,28 @@
 
   <convention>
     <p>
-      Often we write <m>\operatorname{Cl}(p,0)=\mathcal{Cl}(p)</m> for Clifford algebras with no grade-1 objects that
+      Often we write <m>\operatorname{Cl}(p,0)=\operatorname{Cl}(p)</m> for Clifford algebras with no grade-1 objects that
       square to <m>-1</m>.
     </p>
   </convention>
 
+  <convention>
+    <p>
+      Sometimes, it is also beneficial to specify the number of elements <m>r</m> that square to zero using the notation
+      <m>\operatorname{Cl}(p,q,r)</m>.
+    </p>
+    <example>
+      <p>
+        <m>\operatorname{Cl}(p,0,1)</m> is a Clifford algebra with <m>p</m> elements that square to <m>-1</m> and one
+        element that squares to <m>0</m>. We can write such an element as a <m>2\times 2</m> matrix
+      </p>
+      <md>
+        \epsilon := \begin{bmatrix} 0 &amp; 1 \\ 0 &amp; 0  \end{bmatrix} \, .
+      </md>
+    </example>
+  </convention>
+
   <xi:include href="CL2/subsubsec-cl2.ptx" />
-  <xi:include href="CL30/subsubsec-cl30.ptx" />
+  <xi:include href="CL3/subsubsec-cl3.ptx" />
 
 </subsubsection>
