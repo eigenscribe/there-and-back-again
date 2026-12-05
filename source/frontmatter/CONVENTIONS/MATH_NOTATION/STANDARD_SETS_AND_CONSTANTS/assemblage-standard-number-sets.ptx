@@ -13,7 +13,7 @@
         </p>
       </li>
 
-      <li>
+      <li xml:id="li-natural-numbers">
         <title><m>\N</m> (or <m>\mathbb{Z}^+</m>)</title>
         <idx>natural numbers</idx>
         <p><term>Natural numbers</term></p>
@@ -25,7 +25,7 @@
       <li>
         <title><m>\N_0</m></title>
         <p>
-          <m>\mathbf{N} \cap \{0\}</m>
+          <m>\N \cup \{0\}</m>
         </p>
         <p>The set containing the natural numbers and zero</p>
       </li>

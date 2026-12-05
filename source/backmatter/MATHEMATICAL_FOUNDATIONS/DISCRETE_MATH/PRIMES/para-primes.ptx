@@ -13,14 +13,15 @@
 
     <statement>
       <p>
-        In :logo: <em>There and Back Again</em>, we use the define the set of <term>primes</term> <m>\mathcal{P}</m> as
+        In :logo: <em>There and Back Again</em>, we define the set of <term>primes</term> <m>\mathcal{P}</m> as
         the set of integers greater than <m>1</m> that are not in the set of composite numbers.
       </p>
       <md>
-        \mathcal{P} = A \not \, \{ ab : a,b\in A  \}
+        \mathcal{P} = A \setminus \{ ab : a,b\in A \}
       </md>
       <p>
-        where <m>ab\geq 2</m> and <m>A=\mathbb{Z}_{\geq 2}=\{2,3,4,\dots\}</m>.
+        where <m>A=\mathbb{Z}_{\geq 2}=\{2,3,4,\dots\}</m> is the set of
+        <xref ref="li-natural-numbers" text="custom">positive integers</xref> greater than <m>1</m>.
       </p>
     </statement>
   </definition>
