@@ -3,24 +3,28 @@
   <component name="AIDiffSettings">
     <option name="showAIDiff" value="false" />
   </component>
-  <component name="AgentAttachedProjects">{}</component>
+  <component name="AgentAttachedProjects"><![CDATA[{
+  "attachedProjects": [
+    {
+      "path": "C:/Users/sofia/PycharmProjects/scriber-core",
+      "projectDirectory": "C:/Users/sofia/PycharmProjects/scriber-core"
+    }
+  ]
+}]]></component>
   <component name="AutoImportSettings">
     <option name="autoReloadType" value="SELECTIVE" />
   </component>
   <component name="ChangeListManager">
     <list default="true" id="fa07a48c-03ad-45f3-9be9-8bf3bded96f5" name="Changes" comment="clarified discrete bounds convention&#10;&#10;Explained equivalent strict and inclusive integer bounds and added an example. Refreshed graph metadata and IDE workspace configuration, and added a remark-like blocks reference image.">
-      <change afterPath="$PROJECT_DIR$/source/backmatter/MATHEMATICAL_FOUNDATIONS/DISCRETE_MATH/ELEMENTARY_NUMBER_THEORY/PRIMES_AND_COMPOSITE_NUMBERS/def-composite-numbers.ptx" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/source/backmatter/MATHEMATICAL_FOUNDATIONS/DISCRETE_MATH/ELEMENTARY_NUMBER_THEORY/PRIMES_AND_COMPOSITE_NUMBERS/def-prime-and-composite-numbers.ptx" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/source/backmatter/MATHEMATICAL_FOUNDATIONS/DISCRETE_MATH/ELEMENTARY_NUMBER_THEORY/PRIMES_AND_COMPOSITE_NUMBERS/insight-multiplicative-classification.ptx" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/source/backmatter/MATHEMATICAL_FOUNDATIONS/DISCRETE_MATH/ELEMENTARY_NUMBER_THEORY/PRIMES_AND_COMPOSITE_NUMBERS/para-prime-powers.ptx" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/source/backmatter/MATHEMATICAL_FOUNDATIONS/DISCRETE_MATH/ELEMENTARY_NUMBER_THEORY/PRIMES_AND_COMPOSITE_NUMBERS/subsub-prime-and-composite-numbers.ptx" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/source/backmatter/MATHEMATICAL_FOUNDATIONS/DISCRETE_MATH/ELEMENTARY_NUMBER_THEORY/subsec-elementary-number-theory.ptx" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/.idea/webResources.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/SOFIAS-FOLDER/TODO/TODO.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/SOFIAS-FOLDER/TODO/docs/PRACTICE_PROBLEMS/credit_cards_recurrence.md" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/.idea/misc.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/misc.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/.idea/modules.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/modules.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/.idea/there-and-back-again.iml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/there-and-back-again.iml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/.idea/vcs.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/vcs.xml" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/graph-module/notes-graph.json" beforeDir="false" afterPath="$PROJECT_DIR$/graph-module/notes-graph.json" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/source/backmatter/MATHEMATICAL_FOUNDATIONS/DISCRETE_MATH/PRIMES/para-prime-powers.ptx" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/source/backmatter/MATHEMATICAL_FOUNDATIONS/DISCRETE_MATH/PRIMES/para-primes.ptx" beforeDir="false" afterPath="$PROJECT_DIR$/source/backmatter/MATHEMATICAL_FOUNDATIONS/DISCRETE_MATH/ELEMENTARY_NUMBER_THEORY/PRIMES_AND_COMPOSITE_NUMBERS/def-primes.ptx" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/source/backmatter/MATHEMATICAL_FOUNDATIONS/DISCRETE_MATH/PRIMES/subsec-primes.ptx" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/source/backmatter/MATHEMATICAL_FOUNDATIONS/DISCRETE_MATH/sec-discrete-math.ptx" beforeDir="false" afterPath="$PROJECT_DIR$/source/backmatter/MATHEMATICAL_FOUNDATIONS/DISCRETE_MATH/sec-discrete-math.ptx" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/SOFIAS-FOLDER/references/demo.ipynb" beforeDir="false" afterPath="$PROJECT_DIR$/SOFIAS-FOLDER/references/demo.ipynb" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
@@ -52,61 +56,61 @@
   </component>
   <component name="NextEditCompletionFeaturesState">
     <decayedCancelled>
-      <entry key="MS100" value="1.0518389713575798" />
-      <entry key="MS500" value="2.3344509834996865" />
-      <entry key="S2" value="6.3813714439095" />
-      <entry key="S5" value="9.821100130662899" />
-      <entry key="S10" value="11.663427906512972" />
-      <entry key="S30" value="14.883766709990493" />
-      <entry key="S60" value="19.16630496022332" />
-      <entry key="M2" value="24.77313647685262" />
-      <entry key="M5" value="45.50129697875978" />
-      <entry key="M10" value="96.85092148640183" />
-      <entry key="M15" value="155.29095859123038" />
-      <entry key="M30" value="323.7798311636731" />
-      <entry key="H1" value="617.7720489586022" />
-      <entry key="H2" value="1181.3528278812726" />
-      <entry key="H4" value="2263.286865524772" />
-      <entry key="D1" value="8280.75741555883" />
-      <entry key="W1" value="28986.993122739797" />
+      <entry key="MS100" value="1.0" />
+      <entry key="MS500" value="1.0" />
+      <entry key="S2" value="1.0001049009886445" />
+      <entry key="S5" value="1.0561844718476083" />
+      <entry key="S10" value="1.593398140462138" />
+      <entry key="S30" value="6.333409600320585" />
+      <entry key="S60" value="15.390585202583443" />
+      <entry key="M2" value="33.782928583817544" />
+      <entry key="M5" value="80.83509161560055" />
+      <entry key="M10" value="127.3879521798792" />
+      <entry key="M15" value="152.26347653225778" />
+      <entry key="M30" value="190.447480665663" />
+      <entry key="H1" value="287.92300508071105" />
+      <entry key="H2" value="649.9415322025815" />
+      <entry key="H4" value="1593.939357885496" />
+      <entry key="D1" value="7844.811228579206" />
+      <entry key="W1" value="28870.896214783304" />
     </decayedCancelled>
     <decayedSelected>
       <entry key="MS100" value="0.0" />
-      <entry key="MS500" value="0.0" />
-      <entry key="S2" value="0.0" />
-      <entry key="S5" value="8.587841871209233E-249" />
-      <entry key="S10" value="9.267060953295287E-125" />
-      <entry key="S30" value="4.525299627633855E-42" />
-      <entry key="S60" value="2.1272752881393676E-21" />
-      <entry key="M2" value="4.6133491996656865E-11" />
-      <entry key="M5" value="7.607892473117423E-5" />
-      <entry key="M10" value="0.01048037203173633" />
-      <entry key="M15" value="0.060619093714040645" />
-      <entry key="M30" value="0.44905152422126143" />
-      <entry key="H1" value="1.8263020947550672" />
-      <entry key="H2" value="4.745124096162992" />
-      <entry key="H4" value="8.372763086421456" />
-      <entry key="D1" value="16.4675427314479" />
-      <entry key="W1" value="54.03148290294529" />
+      <entry key="MS500" value="1.7437350829279254E-220" />
+      <entry key="S2" value="1.1491325495320081E-55" />
+      <entry key="S5" value="1.0571778386220657E-22" />
+      <entry key="S10" value="1.0281915379064322E-11" />
+      <entry key="S30" value="2.174624600884378E-4" />
+      <entry key="S60" value="0.014892457804201639" />
+      <entry key="M2" value="0.13800685150213982" />
+      <entry key="M5" value="0.7219298126005954" />
+      <entry key="M10" value="1.4186677584546248" />
+      <entry key="M15" value="1.8064109703529039" />
+      <entry key="M30" value="2.3270243367954535" />
+      <entry key="H1" value="2.8822467192122954" />
+      <entry key="H2" value="4.55696495830531" />
+      <entry key="H4" value="7.982710269365482" />
+      <entry key="D1" value="18.134899880786982" />
+      <entry key="W1" value="56.38989100729079" />
     </decayedSelected>
     <decayedShown>
-      <entry key="MS100" value="1.0162827022189895" />
-      <entry key="MS500" value="2.3189797441278603" />
-      <entry key="S2" value="6.369974296592069" />
-      <entry key="S5" value="9.813904021660981" />
-      <entry key="S10" value="11.658393301833572" />
-      <entry key="S30" value="14.864919470424624" />
-      <entry key="S60" value="19.140509626217412" />
-      <entry key="M2" value="24.75143621501303" />
-      <entry key="M5" value="45.48926810558516" />
-      <entry key="M10" value="96.85412978983472" />
-      <entry key="M15" value="155.3459022538117" />
-      <entry key="M30" value="324.224383083836" />
-      <entry key="H1" value="619.5939867789849" />
-      <entry key="H2" value="1186.0935854627328" />
-      <entry key="H4" value="2271.655586959802" />
-      <entry key="D1" value="8297.222465137482" />
-      <entry key="W1" value="29041.02341658109" />
+      <entry key="MS100" value="0.9592641193252643" />
+      <entry key="MS500" value="0.9917167307382933" />
+      <entry key="S2" value="0.9980273135304327" />
+      <entry key="S5" value="1.055279815004989" />
+      <entry key="S10" value="1.5922541578862814" />
+      <entry key="S30" value="6.327962514336787" />
+      <entry key="S60" value="15.396146422662458" />
+      <entry key="M2" value="33.90955316878059" />
+      <entry key="M5" value="81.54619019882314" />
+      <entry key="M10" value="128.79815376576136" />
+      <entry key="M15" value="154.06313513257692" />
+      <entry key="M30" value="192.770313946139" />
+      <entry key="H1" value="290.8023785241365" />
+      <entry key="H2" value="654.4956854034481" />
+      <entry key="H4" value="1601.9189970582358" />
+      <entry key="D1" value="7862.9437289345415" />
+      <entry key="W1" value="28927.28491564114" />
     </decayedShown>
   </component>
   <component name="ProjectColorInfo">{
@@ -169,11 +173,11 @@
       <recent name="$PROJECT_DIR$/assets/elements" />
     </key>
     <key name="MoveFile.RECENT_KEYS">
+      <recent name="C:\Users\sofia\PycharmProjects\there-and-back-again\SOFIAS-FOLDER" />
+      <recent name="C:\Users\sofia\PycharmProjects\there-and-back-again\SOFIAS-FOLDER\docs" />
       <recent name="$PROJECT_DIR$/source/backmatter/MATHEMATICAL_FOUNDATIONS/DISCRETE_MATH/ELEMENTARY_NUMBER_THEORY" />
       <recent name="$PROJECT_DIR$/source/backmatter/MATHEMATICAL_FOUNDATIONS/DISCRETE_MATH/SETS_AND_COMBINATORICS/TERMINOLOGY" />
       <recent name="C:\Users\sofia\PycharmProjects\there-and-back-again\source\backmatter\MATHEMATICAL_FOUNDATIONS\ALGEBRAIC_STRUCTURES\GEOMETRIC_ALGEBRA\GRASSMANN_ALGEBRAS" />
-      <recent name="C:\Users\sofia\PycharmProjects\there-and-back-again\source\backmatter\MATHEMATICAL_FOUNDATIONS\ALGEBRAIC_STRUCTURES\GEOMETRIC_ALGEBRA\GRASSMANN_ALGEBRAS\BIVECTORS" />
-      <recent name="C:\Users\sofia\PycharmProjects\there-and-back-again\source\backmatter\QUANTUM_COMPUTING\QUANTUM_GATES\ONE_QUBIT_GATES" />
     </key>
   </component>
   <component name="RunManager" selected="PowerShell.build.ps1">
